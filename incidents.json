@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年11月28日 00:53",
-  "lastUpdatedISO": "2026-11-28T00:53:18.882801+09:00",
-  "totalCount": 225,
+  "lastUpdated": "2026年11月29日 10:46",
+  "lastUpdatedISO": "2026-11-29T10:46:13.174949+09:00",
+  "totalCount": 226,
   "incidents": [
     {
       "id": "ef6408fa2347",
@@ -87,6 +87,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02dnB2VGVac0VER2didVFZcG5JcjRuTjVlSi15eGRvNzBwRms5X2VIYmlveFNvbWN1VzJfWUVxbzVhS090VVdLMEhMV2tud3lBMHRGbldzNzAtd1JZbWJ4Wm9PRjR2NTM3TkFWSF9iSERUZU5vcHdLdkNGeHpXSmM?oc=5",
       "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "c8070c7dc608",
+      "date": "2026年11月27日",
+      "title": "懸念は「社内情報の漏えい」が46.4%で最多、入力データを学習に使わせない仕組みは19.9%--ThinkingAI、「2026年 AIとSaaSのデータ管理レポート」を公開",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94SjFKU1Yta1ZWUVpzX1FXbE44MWFlQ0NuOUJkaDhrSFFBVWJlWW9zeEdZWmFSZ1VKSGFSck5jeFptRmxrSFB2Zk1fM2xzQzVUNlBseDhHekF3cmgySGViMUpYTjFrQ19rc3Rv?oc=5",
+      "source": "Googleニュース（時事ドットコム）",
       "category": "情報セキュリティ",
       "color": "gray",
       "scale": ""
