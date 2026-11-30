@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026年11月29日 10:46",
-  "lastUpdatedISO": "2026-11-29T10:46:13.174949+09:00",
-  "totalCount": 226,
+  "lastUpdated": "2026年11月30日 21:42",
+  "lastUpdatedISO": "2026-11-30T21:42:02.050680+09:00",
+  "totalCount": 229,
   "incidents": [
+    {
+      "id": "f194f897447c",
+      "date": "2026年11月30日",
+      "title": "武蔵野大学 不正アクセスで8200人余の個人情報漏えい",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YVk5IRGZDbGhONjdabnBWaXVvVHp6Y19ZU004UnJLaVRtc25YZC10eUFtZlozVF9fa05ZTU5uYzYyc1VKNzRnclBFY1dnZlhyZTh3M0RZRE9iNUJ0TmFN?oc=5",
+      "source": "Googleニュース（NHKニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "0018dcd8ad4b",
+      "date": "2026年11月30日",
+      "title": "白石町の歌垣の郷ロードレース大会申し込みシステムに不正アクセス 個人情報漏えいの恐れ | 行政・社会 | 佐賀県のニュース",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBybXhuak90akpmVXRzSHNjYkJ6Njd4eDRDRllmeTVZWF9TQ3FCWHExZG01SkhUTy1UY3BBM24wN05VSUo1VUhyMFJSV3R4eG1WalhCRE5B?oc=5",
+      "source": "Googleニュース（佐賀新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "7eec9afcc0b8",
+      "date": "2026年11月30日",
+      "title": "生徒37人の氏名や進路希望などを学内クラウドに掲載 約4か月間生徒が閲覧可能状態に 北海道札幌白陵高校",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWTnJMM2ZnWGFiS0xfbXlyZFR0akJmdzEySkZGTDJvWmdRVFdnV2t6RUlXUGZXNXFhZDJDVUhuRlNGdVluMnVQTzFUclZ4R2o5TzB5N3dGYzEzYW8zUlR6WEtjZ1pQdVFfM1Y1dmxvV3htSFRzQlVxRGtQcDRfRTg?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
     {
       "id": "ef6408fa2347",
       "date": "2026年11月27日",
