@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026年11月30日 21:42",
-  "lastUpdatedISO": "2026-11-30T21:42:02.050680+09:00",
-  "totalCount": 229,
+  "lastUpdated": "2026年12月1日 14:20",
+  "lastUpdatedISO": "2026-12-01T14:20:35.716154+09:00",
+  "totalCount": 232,
   "incidents": [
+    {
+      "id": "c7be158d76db",
+      "date": "2026年12月1日",
+      "title": "AIで作った架空の個人情報6億件を“わざと流出”させる作品 東京藝大院の半田壮玄氏が制作中、攻撃をリアルタイムで可視化",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RY1c4YnZERm15Z2RaeHdrSTVQbXJyQ0c0VTN4RXBqMnB6MXN5akZ4eGdfTFJsY19XeHhMSUlyUVZvS0p6X0hkdFk3aEdhaDZVZk5weE9UTE84ZmRXeHJjMHk5a0dTbkxsWlpXQ1FzcXpFVGtYenc?oc=5",
+      "source": "Googleニュース（https://mediadogs.jp/）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "e3e70056dc29",
+      "date": "2026年12月1日",
+      "title": "子どもの個人情報が勝手にPTAへ…公立校「無断提供」の慣例、アップデートできる？",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ySUxRVGJFRkhfcUluMXpNRjBxN1UwQ1NCdXRBN0F5c09EV2xncUs2dTZnZk16M1RnN3ZOWjRRTXY4WGR6YVA0WnI4YWk4SFZtLW5N?oc=5",
+      "source": "Googleニュース（東京新聞）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "97615104c483",
+      "date": "2026年12月1日",
+      "title": "児童扶養手当の支給停止通知書を誤って別人に送付",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zTjQ4c1d0WlV4djJpZDdscFF3MktEaUlYTEVYWWZWNDhaeGxUZmpieGYxRmpWc3gwdXFXZ3lwQjFuc3F3aGpPdlY2RjQ1M3c5azlGTUE0LUpTWUoxSDBtZE0zbXR3cndqUXJVOQ?oc=5",
+      "source": "Googleニュース（ScanNetSecurity）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
     {
       "id": "f194f897447c",
       "date": "2026年11月30日",
