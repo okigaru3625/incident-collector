@@ -1,0 +1,59 @@
+{
+  "generated": "2026年12月2日 01:59",
+  "months": [
+    {
+      "month": "2026-12",
+      "collected": 3,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-11",
+      "collected": 109,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-10",
+      "collected": 20,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-09",
+      "collected": 14,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-08",
+      "collected": 14,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-07",
+      "collected": 20,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-06",
+      "collected": 24,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-05",
+      "collected": 12,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
+      "month": "2026-04",
+      "collected": 16,
+      "isen": null,
+      "ratePercent": null
+    }
+  ]
+}
