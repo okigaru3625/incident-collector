@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月1日 14:20",
-  "lastUpdatedISO": "2026-12-01T14:20:35.716154+09:00",
-  "totalCount": 232,
+  "lastUpdated": "2026年12月2日 09:47",
+  "lastUpdatedISO": "2026-12-02T09:47:39.781357+09:00",
+  "totalCount": 236,
   "incidents": [
     {
       "id": "c7be158d76db",
@@ -34,6 +34,50 @@
       "source": "Googleニュース（ScanNetSecurity）",
       "category": "誤操作・誤公開",
       "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "3b37fe077336",
+      "date": "2026年12月1日",
+      "title": "武雄市立川登中の学習支援サービスに不正アクセス 生徒や卒業生、教職員132人分の個人情報が漏えい",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43Vm8xdXR0cnpYMG40MHRCME5tT3FiZVByWTRFc0xNTmgtdk93bHp2dTRka1VVa0hXU3Q3Q19oNFdPcUNybTkxSWs2OXRvdzZXWmZZVzN3?oc=5",
+      "source": "Googleニュース（佐賀新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "ec95564df86b",
+      "date": "2026年12月1日",
+      "title": "三次市の保育所利用者の個人情報、外部流出か 運営会社ツールに不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kWHBCRFpocnBjSWdsa0FWWmMxYnQ4X1JnZndFU3N0cmVCLVh0Y3FlQVF5MGt2QjZfMkphQTlJLXJ2Wl9ndTN4MDBSQQ?oc=5",
+      "source": "Googleニュース（47NEWS）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "ade63a575009",
+      "date": "2026年12月1日",
+      "title": "学校向け生成AI「スタディポケット」にサイバー攻撃、教員・生徒の個人情報が閲覧される",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkVrV0RxN2hTZ3cydGhPRWlJN0pwVjZLdkg5d0UyV1QwVUZOdjM2R1hFWE5oU1EwR2Qwb2dmamR6ejJwNkp5NEE5NTFtcldrSUplWWEtRkpZeXhQR2RiNVNVNkI2UkE3MGFsMFc1dnN6c3hpc1NCOFo4ZHFWYW5MUU4wcXRvTmhuRk5NWUp0dE1EbEZMcTgwNVFXT0piTWs?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "5f648202e8b0",
+      "date": "2026年12月1日",
+      "title": "金融スクール「GFS」にサイバー攻撃、約11万人の個人情報漏洩の恐れ-第二報|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSkpyQU0yQmdPR2J3Z2dqQXlpRDJ1aUNIOGdCaVl1TElQT3d5YkxCbE9YNkNFTUozM3ZEcFpwTnA1aVlrUGNiR0FmOTRDeWtPaTRoZWtfMUE2Y01DQm1UQnlMZ2hhTm5rREsyakUxcVp0RGczRHI5Z0w2a0lGN1B5NnZIZzZKQ2w3?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
