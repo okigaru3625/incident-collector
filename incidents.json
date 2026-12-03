@@ -1,8 +1,85 @@
 {
-  "lastUpdated": "2026年12月2日 09:47",
-  "lastUpdatedISO": "2026-12-02T09:47:39.781357+09:00",
-  "totalCount": 236,
+  "lastUpdated": "2026年12月3日 10:22",
+  "lastUpdatedISO": "2026-12-03T10:22:02.869570+09:00",
+  "totalCount": 243,
   "incidents": [
+    {
+      "id": "53f7317e278d",
+      "date": "2026年12月3日",
+      "title": "AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘",
+      "description": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、「AIエージェント」を活用したサイバー攻撃について注意喚起を行った。攻撃手法などは従来と大きく変わらないものの、攻撃が大幅に高速化、大規模化しており、多層防御やインシデント対応を求めている。",
+      "url": "https://www.security-next.com/193679",
+      "source": "Security NEXT",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "5a67e8142fbf",
+      "date": "2026年12月2日",
+      "title": "業務システムや予約システムに不正アクセス - インドアゴルフスクール",
+      "description": "インドアゴルフスクールを展開するステップゴルフは、業務システムなど複数のシステムが不正アクセスを受け、会員らの個人情報が流出した可能性があることを明らかにした。",
+      "url": "https://www.security-next.com/192749",
+      "source": "Security NEXT",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "a8406fe96588",
+      "date": "2026年12月2日",
+      "title": "個人情報記載のカード11人分紛失 西和養護学校（朝日新聞）",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FY2pVN3J1aGtPYmJtblp0bFFqczFKa09idVhxNjRFM1RnUmdFaTVGTEExZU9Zck5YNENNWjhsSHlRZ1dQY3B4TDVWOHB5VDFJR1I0cmUwdm1NNk1xZXBHbG5qRm5FNzY2a2dNSUROWUlNWER2M3cwdjNXb19Ta3c?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "f9e0673a74a7",
+      "date": "2026年12月2日",
+      "title": "和歌山の県立学校47校の児童生徒ら2万5000人の個人情報が3日間閲覧可能に",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVIxd25kMXowRmVsNm9ieENMaWlYME1OeF9jSGo0cENUTTNIaTNDWlJxSWRoWVVnMkNxa2ZkY19sRmdYTm9sQlBZc1hIU29BODd0MnlzU1BwbmRMTHFuX3dSNlpVZmo4Sm5FcnpnQnNGWU9tMVJSMDAzQllFMlFsbG1nNGhjajZLOVlTMzBJZkxla1dJaXfSAZYBQVVfeXFMTnlSMXduZDF6MEZlbDZvYnhDTGlpWDBNTnhfY0hqNHBDVE0zSGkzQ1pScUlkaFlVZzJDcWtmZGNfbEZnWE5vbEJQWXNYSFNvQTg3dDJ5c1NQcG5kTExxbl93UjZaVWZqOEpuRXJ6Z0JzRllPbTFSUjAwM0JZRTJRbGxtZzRoY2o2SzlZUzMwSWZMZWtXSWl3?oc=5",
+      "source": "Googleニュース（Infoseek）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "e9b2d16c82f8",
+      "date": "2026年12月2日",
+      "title": "通信アプリ上で476万件のIDやクレカ情報など公開、不正アクセス行為助長 容疑で京都の高校生を逮捕",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TdWkxUDJ4cGRRb3ppcWhuNy1PVmV0UDZoVG8xODdtYmxPRjVIUTZwck44ZnZwdUF2a21VRVhHVmM3S2RFU3FIRXdIMkVhczk5aVIxZGhVS3M?oc=5",
+      "source": "Googleニュース（京都新聞デジタル）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "12775b290c0c",
+      "date": "2026年12月2日",
+      "title": "辻調理師専門学校、IDCフロンティアへのランサムウェア攻撃で受講生211名の顔写真データが消失 バックアップも被害",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWFBM1A5SkM3OGstVFlGTGE5N0dpRXcxbDZHXzJlbkhpRTdEOTdGdDIwNXV6X2t2VDByRWFxdDRlaDd5aDBfenlrMldiNVFTdXduMlZZQ283cHlhbW9RVmxEcUJ1aTl4TlYtTTRuNmtfSzVqa2FpejQydDJYTUJnUG80WFJMWGg3QXBlLTNFb0E2VU9aSHEyUE1lLV8xU3hDRnRxcWoxR3JVMEU?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "ランサムウェア",
+      "color": "red",
+      "scale": ""
+    },
+    {
+      "id": "eb5153a99478",
+      "date": "2026年12月2日",
+      "title": "慶應義塾大学、ChatPlusへのサイバー攻撃でチャット問い合わせサービスを終了 過去の問い合わせ履歴の漏洩を調査",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3JoNVNONzlVMTZDU1NsZ05od0FYOTh0dFhzTC1DMXRFRE9IV19qc2NvYUFOTXY5c2c5UThwNVhWQUhUazQxeVZydURDV2htRUo5WjM1WFhEV2hvMXBLbXlZdnlOejVhd296RHhmYjFOTzlpR1ZuQzB4RkVrZVJPdDlSdDlPRFVqanR1QlcweHhUWTNUYzM0?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "c7be158d76db",
       "date": "2026年12月1日",
