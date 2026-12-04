@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月3日 10:22",
-  "lastUpdatedISO": "2026-12-03T10:22:02.869570+09:00",
-  "totalCount": 243,
+  "lastUpdated": "2026年12月4日 12:45",
+  "lastUpdatedISO": "2026-12-04T12:45:28.811512+09:00",
+  "totalCount": 249,
   "incidents": [
+    {
+      "id": "731e04683a63",
+      "date": "2026年12月4日",
+      "title": "大学生協事業連合、東北の12生協・8,351名の個人情報漏洩の恐れ 自動車学校の申込書PDFが外部から閲覧可能に",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGltcXZNTlY2a05xLU13d3lKS2NBODh5cFFpd1JZeElXcXpCbnhoNU8ycFpxTTFuYkp3azhVaGQ3dzNDcm9zTklIZnBDNzNyODF3Sjg2c3pCd1dXcndrU1JNUHFrQUR0Vzg2ZDhsY3ZHRjF3VUdOSHBLcXI5cG9ibFVmUzdvTzZhN3NZbjNGaGg4NjJnTllpc1RZbWd4QWFMbEE?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
     {
       "id": "53f7317e278d",
       "date": "2026年12月3日",
@@ -10,6 +21,39 @@
       "description": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、「AIエージェント」を活用したサイバー攻撃について注意喚起を行った。攻撃手法などは従来と大きく変わらないものの、攻撃が大幅に高速化、大規模化しており、多層防御やインシデント対応を求めている。",
       "url": "https://www.security-next.com/193679",
       "source": "Security NEXT",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "c2a16e8e7447",
+      "date": "2026年12月3日",
+      "title": "就職支援サイトで個人情報が閲覧可能に - 福井県",
+      "description": "福井県は、県内への就職を希望する学生や社会人向けの就職支援サイト「291JOBS」において個人情報が漏洩したことを明らかにした。",
+      "url": "https://www.security-next.com/193495",
+      "source": "Security NEXT",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "aa36d733e92d",
+      "date": "2026年12月3日",
+      "title": "県立看護大学で不正アクセス 個人情報漏えいの可能性を調査",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUnZUNWIyVVllazdIdWdfempuUWhBdmJ0WEFleENSXzhPaWpiNTVDaUdheExTLUZoNElXU3Z5aEtjdFdTN0EtVGRWU0FJSDRBRXpxWjNR?oc=5",
+      "source": "Googleニュース（上越妙高タウン情報）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "644193032316",
+      "date": "2026年12月3日",
+      "title": "上越市の新潟県立看護大学に不正アクセス 学生や教職員の個人情報漏えいの可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hei11cEVEQk51WlNaQVdySHEyQm9FY0UtZXdSRXBsNnAwUXdqQ2Fkc3p6YlRJRUNtaUI1WjYtYWNhMm9KTTg2Yk55ZUZXSVMyeWxwUg?oc=5",
+      "source": "Googleニュース（上越タウンジャーナル）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
@@ -78,6 +122,28 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "1e20e91e71ff",
+      "date": "2026年12月2日",
+      "title": "ニュース検定受験者らの個人情報53万件漏えい　不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSk5ITTloZjdYNFgtYUpWRGRuTTRGQnVmM1V4VnJMcURzOUtnSXRRUDRrcVNTSW1YM1ZLY3o1eFprNXdUWG5sMmd1eWRMQjVuZDBUZ2ViRkcxZllNenVsTVJ6eGN4WDBpVHRpMWt2S2t6a0hfN0J1T01LcjhZUUoxMjlpdURrVDJtMFNCSGlvSWRhZTjSAZgBQVVfeXFMTzBtR1JORW5lbUVIMnQ2ZlVaNmdsVTNNTjJwWlFJSkpMejV5bXZYUDdUUDk3VVR0V1BjT2ZNMFVHSWlKT3pkdUZObDg2Tk5ZeVRyQXQyZFN4aEhFR1VTLWhuZG1BZUU4X0NBWFl0eEVpRlZja19hX3RrZy1OSVM0TklFSW5DUzhPcnRPRkhTSEtuTzFTeHNXSGo?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "2d3cd154dcbd",
+      "date": "2026年12月2日",
+      "title": "金正恩氏の国賓訪中、北京の自国大使館に宿泊か 身体情報漏えい警戒",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhWXVmS0ZLazBjWllfek4yNDBjamhXNnc2WDk0NDc3aHRFQTRaRVlNelZib2lxUkI2S0tBZlY4MlBEeFpUd2U1dG5TbjJqb1MyRG16QVNoZEpQaUl0eVZHcmhCYnY?oc=5",
+      "source": "Googleニュース（Dosya Haber）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
