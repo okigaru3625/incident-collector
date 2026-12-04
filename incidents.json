@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月4日 12:45",
-  "lastUpdatedISO": "2026-12-04T12:45:28.811512+09:00",
-  "totalCount": 249,
+  "lastUpdated": "2026年12月4日 23:09",
+  "lastUpdatedISO": "2026-12-04T23:09:58.524722+09:00",
+  "totalCount": 253,
   "incidents": [
     {
       "id": "731e04683a63",
@@ -12,6 +12,39 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "誤操作・誤公開",
       "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "c31c3e8fb705",
+      "date": "2026年12月4日",
+      "title": "大阪ガスに不正アクセス、「マイ大阪ガス」など家庭・業務向けの9サービスを停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1VEp6c2hQdENJZGNrLTIyY0tFcXZXdnBFdDg3bnFIaUZtTVozN24wSnlRbTJEU1hxV2Y1Ny1tdnBzb1pOcUluQU1RSW8wczJNZFhz?oc=5",
+      "source": "Googleニュース（ビジネス+IT）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "056fa0d23bf6",
+      "date": "2026年12月4日",
+      "title": "自動車用品大手「オートバックス」のＥＣサイトに不正アクセス、３万８５１０件の会員情報漏えいか",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZRVFMZGNjZ0tGd1RiUVJGZzdySGd1eHlMZ1duZ3hYbGdkV2lDQmQyMHkza0J3LS1YVzBtZEtfZTdKamtBeVlvLU1UY243Tmc4VWdiRm1xVW1mU1dpNlFWUkpKZHc?oc=5",
+      "source": "Googleニュース（読売新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "625e2b543503",
+      "date": "2026年12月4日",
+      "title": "セキュリティー会社が不正アクセス被害 徳島県立校の学校用メールアドレス8400人分漏えいか",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMbFNPbnl1MHU1Z0xXWHJVZkk3UFR6X1h4VmhSTHI0UUhEdFV2WnAzWloxSEtTSVptZnc0bUJyUFhyUENaUTdBLXYzeHZMbHI3a3phYlVn?oc=5",
+      "source": "Googleニュース（徳島新聞デジタル）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
@@ -221,6 +254,17 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "102662329acc",
+      "date": "2026年12月1日",
+      "title": "小学校で集団ノロウイルスか 250人以上が体調不良 大阪・豊中市 – Quebee キュエビー",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45a1JKTTE2Uy1BUEZtLUdEZXU3WDdLcWpGeFpZXzZHN0l5b0hvNC1yQV9rYXFlWFFGOGk0VThNNVpILW1yZFpGMUY3b3BHQnNSWGczajBtVFo?oc=5",
+      "source": "Googleニュース（QAB 琉球朝日放送）",
+      "category": "マルウェア感染",
+      "color": "red",
       "scale": ""
     },
     {
