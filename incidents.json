@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月4日 23:09",
-  "lastUpdatedISO": "2026-12-04T23:09:58.524722+09:00",
-  "totalCount": 253,
+  "lastUpdated": "2026年12月5日 07:15",
+  "lastUpdatedISO": "2026-12-05T07:15:41.769352+09:00",
+  "totalCount": 255,
   "incidents": [
     {
       "id": "731e04683a63",
@@ -48,6 +48,17 @@
       "scale": ""
     },
     {
+      "id": "7c106d91263b",
+      "date": "2026年12月4日",
+      "title": "東京大学の共同研究拠点「JHPCN」のWebサーバから情報漏えい 設定の不備と不正アクセスで申込者ら最大2,001人分",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBaNUpkbUNYM1ZrTHBQS0gwUVlhRGZVZHlabU9HcmhMcGY1RHoxaklRdXl0NjZoVk5wYndtblJDbXJFSzFsbGpmVg?oc=5",
+      "source": "Googleニュース（株式会社アクト）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
       "id": "53f7317e278d",
       "date": "2026年12月3日",
       "title": "AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘",
@@ -87,6 +98,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hei11cEVEQk51WlNaQVdySHEyQm9FY0UtZXdSRXBsNnAwUXdqQ2Fkc3p6YlRJRUNtaUI1WjYtYWNhMm9KTTg2Yk55ZUZXSVMyeWxwUg?oc=5",
       "source": "Googleニュース（上越タウンジャーナル）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "f8b0113ab0cf",
+      "date": "2026年12月3日",
+      "title": "サイバー攻撃を防ぐ“ホワイトハッカー”育成の現場 国家資格目指す学生たち",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54N2FPQWtiSE9qay1EWXVVUjZjVUR1RGFVZnl1MTVPWGJtaHctTWVDb0h2VVM1bTg4d1ZhNVlzRi1Ua0l2NXdVS1ZIaVgyOVMyX2UzOTZ3bUFJZXVHSi1iWVBnb0ZzSFU4djhmVi1R?oc=5",
+      "source": "Googleニュース（au Webポータル）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
