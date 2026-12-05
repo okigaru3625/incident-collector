@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月5日 07:15",
-  "lastUpdatedISO": "2026-12-05T07:15:41.769352+09:00",
-  "totalCount": 255,
+  "lastUpdated": "2026年12月5日 23:57",
+  "lastUpdatedISO": "2026-12-05T23:57:09.570523+09:00",
+  "totalCount": 256,
   "incidents": [
+    {
+      "id": "f0e54b803339",
+      "date": "2026年12月5日",
+      "title": "大阪公立大にランサム攻撃 個人情報、１３万人流出恐れ",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RRzRTMXpyeEdoYjVUclZObGJWVEd1YlEyQ3h0TF9OSWlhaThlUjMxbkRkdFR3U2hIbmtna2NzUDgyVVZZWjFIVWFWU05kdmVPZTVzeUh2YjZGenRDbVdodFlFc3RlR05VdEtSWVlMdGpUZHRmWWc?oc=5",
+      "source": "Googleニュース（山陽新聞）",
+      "category": "ランサムウェア",
+      "color": "red",
+      "scale": ""
+    },
     {
       "id": "731e04683a63",
       "date": "2026年12月4日",
