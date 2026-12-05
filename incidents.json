@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月5日 23:57",
-  "lastUpdatedISO": "2026-12-05T23:57:09.570523+09:00",
-  "totalCount": 256,
+  "lastUpdated": "2026年12月6日 07:08",
+  "lastUpdatedISO": "2026-12-06T07:08:25.778569+09:00",
+  "totalCount": 257,
   "incidents": [
     {
       "id": "f0e54b803339",
@@ -208,6 +208,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhWXVmS0ZLazBjWllfek4yNDBjamhXNnc2WDk0NDc3aHRFQTRaRVlNelZib2lxUkI2S0tBZlY4MlBEeFpUd2U1dG5TbjJqb1MyRG16QVNoZEpQaUl0eVZHcmhCYnY?oc=5",
       "source": "Googleニュース（Dosya Haber）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "c29ea7d90c99",
+      "date": "2026年12月2日",
+      "title": "チームズで県立学校情報漏えい疑い",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GTGswa0gycXlBUUlOWVpiOC1kZDJYWERzR1hoVTJTN0hHWFlyMWRaY0dEbjRtazhCUXQ4VnM1Y3hiX1AyMmkxWmd0NUctUC1tVHpuTHRuVVdOaGFFdXBrTXF3WXI?oc=5",
+      "source": "Googleニュース（テレビ和歌山）",
       "category": "情報セキュリティ",
       "color": "gray",
       "scale": ""
