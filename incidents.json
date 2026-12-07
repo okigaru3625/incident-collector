@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026年12月6日 07:08",
-  "lastUpdatedISO": "2026-12-06T07:08:25.778569+09:00",
-  "totalCount": 257,
+  "lastUpdated": "2026年12月8日 02:58",
+  "lastUpdatedISO": "2026-12-08T02:58:02.512065+09:00",
+  "totalCount": 261,
   "incidents": [
+    {
+      "id": "5b46860d142d",
+      "date": "2026年12月7日",
+      "title": "「封筒ごと風に飛ばされた」 中学校１校分の賞与明細紛失 業者が配達中に…捜索を依頼 北海道教育委員会",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLRVJ4MVUwU1F6ZHNncEZsZmFQNXBaeDFxVzRkLW9GdFNlUTJoZ19sVmtvMktkZzZ0Y29FcXRRdnRVVHFIaGFXOXRHZndyMEh3V1pGX3U2R3UwWWxzYVhEWlAxS3ZqeUJpS3duMHRfb2RFU2RPS1c4T28tN194Sms?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "5fa58e955e81",
+      "date": "2026年12月7日",
+      "title": "県立学校の生徒ら1万5000人分のメールアドレス閲覧可能状態に",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BYTJDWDRLamJxRDFvcllOdjdwWVRsc3gyLV81d2tWX2hHVnZNbXdubVpnVHRCRWRtai1PbkQtbVFHMlN2NHZueXJxRjc1UjBvYTV6WWI4X0tXa200LUhRLWxYUGZteG9wRE54V0E4elFJWldPQkVaU2NEMNIBgAFBVV95cUxQTGx3UDhlUm1qcVU4aU5FSE5POG94VnNYc0w2QU8tbDJ6X2ROb0d4aFFMZkYycVZsR0gwaUtzSGFkYlgwSVZ2RWVMdU93VDRoYmdMY041bktVbzE2RkFNLXcyWVFtTTkySDRIME9LX0VUNnp3MWFmUHZUdExsLW9OQw?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "be492eb28511",
+      "date": "2026年12月7日",
+      "title": "Solvvyのクラウドにサイバー攻撃、八王子学園都市大学「いちょう塾」で最大1万4,407件の個人情報漏洩のおそれ 講師の銀行口座情報も対象|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa19yUEtDYjVCWkM3RUVMX1Z6eThZN1l3aWYwSEoxLU9BNXZpWmF2MVRoaTUtVXA2ckJ6a1JJbmFDVzJwVWs1S2hSajJPeGJfcl9iaEtzTGtjcmV5dTFuSC1fUkl5T0dUbURTUVFFS2UxNnlXbnRReE10YjJkWUFUQUZMOHZDRjJQajdZaFJ1TDlfZzlmQ1F5cGJ0Nm5CNXJpUmJpT2RMdjVHSFFzd2ItYl9sN0Jsb3dkQkE1eQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "f0e54b803339",
       "date": "2026年12月5日",
@@ -309,6 +342,17 @@
       "source": "Googleニュース（QAB 琉球朝日放送）",
       "category": "マルウェア感染",
       "color": "red",
+      "scale": ""
+    },
+    {
+      "id": "27652b387e46",
+      "date": "2026年12月1日",
+      "title": "ワンキャリア、「KARTE」への不正アクセスで就活サービス利用者の内部ID・大学名など最大13万8,768件が流出の可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tQ1B2NDFzcFNzem53VGhabm5pbTlQY1FfYTYxVEVRdlJ5QUhtX2VSRExSbTJrckxIVFJMS013MndZSTRTakIybjRsWVdIMWN6cUdfVW9RN1FZcVB6Nl9UWk82TmtpV1d6V2Ryc0cwYTd0NVUt?oc=5",
+      "source": "Googleニュース（london3.jp）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
