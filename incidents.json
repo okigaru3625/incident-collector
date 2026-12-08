@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月8日 02:58",
-  "lastUpdatedISO": "2026-12-08T02:58:02.512065+09:00",
-  "totalCount": 261,
+  "lastUpdated": "2026年12月8日 14:58",
+  "lastUpdatedISO": "2026-12-08T14:58:31.067724+09:00",
+  "totalCount": 263,
   "incidents": [
+    {
+      "id": "4589b1a51786",
+      "date": "2026年12月8日",
+      "title": "山口県立学校児童生徒のアドレス閲覧可能に/県教委、不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90ZmZIMlh2ZkVxd1JPQ1F3OFJ2bU9LX0Jsd1Jzb3ROMHFlX3Mtam9wbC1aS3ZNaDBTelNyTFdNQ2x4MFF0WmZ5LXJDTUJuaUtQX014WG5ZY2ltR0lBTnhWN0ZwSzd1YmFlMFE?oc=5",
+      "source": "Googleニュース（山口新聞 電子版）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "5b46860d142d",
       "date": "2026年12月7日",
@@ -254,6 +265,17 @@
       "source": "Googleニュース（テレビ和歌山）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "d802b55955eb",
+      "date": "2026年12月2日",
+      "title": "小学校で児童ら256人がおう吐など胃腸炎の症状 ノロウイルス集団感染か 冬が発生ピークで要注意 感染経路や対策の確認を",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zT1lyU2lQN3ZNME5KbDNkTTdlZjctMHMyZThyTF9TeEtPbjdkZXJ6WTFrNkdHR3B3anBxWGhXRFZPamRZQTlKUlI4WjlQb2hBTHFOcldPTGZIbi1GZ2xjSmtR?oc=5",
+      "source": "Googleニュース（朝日放送）",
+      "category": "マルウェア感染",
+      "color": "red",
       "scale": ""
     },
     {
