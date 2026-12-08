@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月8日 14:58",
-  "lastUpdatedISO": "2026-12-08T14:58:31.067724+09:00",
-  "totalCount": 263,
+  "lastUpdated": "2026年12月9日 02:44",
+  "lastUpdatedISO": "2026-12-09T02:44:55.904415+09:00",
+  "totalCount": 267,
   "incidents": [
     {
       "id": "4589b1a51786",
@@ -10,6 +10,39 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90ZmZIMlh2ZkVxd1JPQ1F3OFJ2bU9LX0Jsd1Jzb3ROMHFlX3Mtam9wbC1aS3ZNaDBTelNyTFdNQ2x4MFF0WmZ5LXJDTUJuaUtQX014WG5ZY2ltR0lBTnhWN0ZwSzd1YmFlMFE?oc=5",
       "source": "Googleニュース（山口新聞 電子版）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "5a7825e348d5",
+      "date": "2026年12月8日",
+      "title": "市教委から貸与の携帯電話 １台を紛失、甲府市の小学校",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wZTBFN0otSmhyUHhhZ3NZTUtfX1ExenlrMUtfVFV2OHBEbnJuNS1fS1hmeXNZQjV0SUNNTElMNWFqblpBbmZWOWpaSkdXQWZCVnl3MWxkLTFKa19lWWtBb0lHdHU?oc=5",
+      "source": "Googleニュース（sannichi.co.jp）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "1f26ca3b5bbc",
+      "date": "2026年12月8日",
+      "title": "新潟市立小学校の児童4人、職員32人の氏名が流出 公開型グループチャットに第三者が書き込み",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wdDhWMXA2bVdQWGdPNld6eUVtY3lKTV9FR0ViQTROTGFLYWhDVEZfOTF1X2J1V013aUN6bEQxX3YtcWl0eHVrT0lBSVNESl9UQW5GZFI1eDhTTnpZV1E?oc=5",
+      "source": "Googleニュース（新潟日報）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "f9ccc62d192a",
+      "date": "2026年12月8日",
+      "title": "メッセージアプリに不正アクセスか 遠足の情報共有で児童と職員の情報漏洩 (2026年12月8日掲載)",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pWmo0UUJybUViU3Q5MFlqYkc4eTFvTFRGczhfN0Fwdk1MVWJoVUo1UnBoY3FCWk9aMG9RSktWbXVTdkM1bXc3cTZDMzQzcS1BdEEyMW53NmdWZzI2LUE?oc=5",
+      "source": "Googleニュース（ライブドアニュース）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
@@ -45,6 +78,17 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "12cd59a12dc8",
+      "date": "2026年12月6日",
+      "title": "楽天証券、個人情報大量流出後も記者会見なく…進む顧客離れ グループ全体へ不信感波及",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IOVZPeG11R1RGQUdTN3M5MFFiS0ZVUUJqMllFUmNFa0pESVVSRV9OdnBkT2ktMXl2LThnRzQzNk9FX1Y5bW1vWmdxRmNkZi1Gb044RFk3Njc4ajRDUHRHamRrWHVfM1NWMHRRUmtsUlJvTzVxc2c?oc=5",
+      "source": "Googleニュース（産経ニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
