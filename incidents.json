@@ -1,8 +1,52 @@
 {
-  "lastUpdated": "2026年12月9日 12:05",
-  "lastUpdatedISO": "2026-12-09T12:05:57.970690+09:00",
-  "totalCount": 268,
+  "lastUpdated": "2026年12月10日 04:45",
+  "lastUpdatedISO": "2026-12-10T04:45:07.659444+09:00",
+  "totalCount": 272,
   "incidents": [
+    {
+      "id": "5954b310e918",
+      "date": "2026年12月9日",
+      "title": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
+      "description": "千葉県は、県立高校7校でメールアカウントが不正アクセスを受けたことを明らかにした。大量の迷惑メールが送信されたという。",
+      "url": "https://www.security-next.com/193234",
+      "source": "Security NEXT",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "090d0df71409",
+      "date": "2026年12月9日",
+      "title": "【速報】佛教大学で個人情報漏えい可能性 システムに不正アクセスの形跡",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HZzlBMnRSOHhoUi0yUkc3UHlxZTRva1Nsbm5UR2g5TGEyZXQ4WVNMZ05Yem90c005TTd1T2tBczE2SUtQaTd0ZTkzLTRKZkJZLXFabV95S0M?oc=5",
+      "source": "Googleニュース（京都新聞デジタル）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "e388552d240e",
+      "date": "2026年12月9日",
+      "title": "PTA、ゼロから改革を 個人情報無断提供・実質的な強制加入…「慣例より保護者の意思尊重を」",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN25td1dKZ2lETTlZb3g5UzlwQ1drd0ItcXJTM3U4WmZ1bW5DLTVPWERTVjBkMDN5LUNBTEJBQUxETHExazBkc2RXUzFIajM5ZHUwSw?oc=5",
+      "source": "Googleニュース（中日新聞Web）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "0c8b55ae3a22",
+      "date": "2026年12月9日",
+      "title": "同志社大、ネットワーク環境を刷新--Wi-Fi 7採用、不正アクセスの侵害対策強化",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFRDBDMEVuR3pnakxpam5pSjZqbnlNN0xLTm0xNVgwT2NoaUY3MDZ4eHptZ3FoNGIxT3RyNkx1N1lDd0s0OFhreXVGRU1fMmQ1VUFj?oc=5",
+      "source": "Googleニュース（ZDNET Japan）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "4589b1a51786",
       "date": "2026年12月8日",
