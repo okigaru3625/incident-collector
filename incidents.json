@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月9日 02:44",
-  "lastUpdatedISO": "2026-12-09T02:44:55.904415+09:00",
-  "totalCount": 267,
+  "lastUpdated": "2026年12月9日 12:05",
+  "lastUpdatedISO": "2026-12-09T12:05:57.970690+09:00",
+  "totalCount": 268,
   "incidents": [
     {
       "id": "4589b1a51786",
@@ -76,6 +76,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa19yUEtDYjVCWkM3RUVMX1Z6eThZN1l3aWYwSEoxLU9BNXZpWmF2MVRoaTUtVXA2ckJ6a1JJbmFDVzJwVWs1S2hSajJPeGJfcl9iaEtzTGtjcmV5dTFuSC1fUkl5T0dUbURTUVFFS2UxNnlXbnRReE10YjJkWUFUQUZMOHZDRjJQajdZaFJ1TDlfZzlmQ1F5cGJ0Nm5CNXJpUmJpT2RMdjVHSFFzd2ItYl9sN0Jsb3dkQkE1eQ?oc=5",
       "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "18c1a6fd1a11",
+      "date": "2026年12月7日",
+      "title": "京都芸術大学、Notion AIを利用した際のチャット記録の一部が外部から閲覧できる状態になった可能性 委託先Fireworks AIへの不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wQVVwdm9UVkhzZHBrM2kya1ZuUEUxQkRfSkM5MG1CYlEtT0FuaUE1R0JoSUwwRE13S01YQzJ5NU5pbHJyS1ZNQ25XeXE0RThVeGV6Vm9mMVBQeTFia2JsU1FfT1JiRklidVJOQ1FLdXZ6TThPSkE?oc=5",
+      "source": "Googleニュース（london3.jp）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
