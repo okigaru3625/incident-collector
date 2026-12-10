@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026年12月10日 04:45",
-  "lastUpdatedISO": "2026-12-10T04:45:07.659444+09:00",
-  "totalCount": 272,
+  "lastUpdated": "2026年12月10日 18:08",
+  "lastUpdatedISO": "2026-12-10T18:08:58.893213+09:00",
+  "totalCount": 275,
   "incidents": [
+    {
+      "id": "057b51a7d973",
+      "date": "2026年12月10日",
+      "title": "弘前大生らのメアド 121人分漏えい",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sZXZ1TVhtYV8wcWI4SFpBdGFRM3d2c21CbHdFbGJyME8tSEdTN3F3WDRRRlpvYmpjdTFQaDlrSkstQkprQnNPN1VmOA?oc=5",
+      "source": "Googleニュース（47NEWS）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "7a01f0a8ef9f",
+      "date": "2026年12月10日",
+      "title": "周南市の小中学生使用端末で不正アクセス/アドレスなど閲覧可能に",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KNjhyMFNWU1NIeG5ZeW00UUNZWEtiN1pSOW9NMlg1dmEzOEZXaUExOEZxVHhhNWI5dnU4LTc4TmhuSnBMVXd6czBSeEZucVM5eVhEY1Z3dlpuSzY2TlJfU3BqRVd0d2pmWXc?oc=5",
+      "source": "Googleニュース（山口新聞 電子版）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "6eb74aafc4f5",
+      "date": "2026年12月10日",
+      "title": "発電大手JERAへのサイバー攻撃、506件の個人情報流出を確認 発電所設備や点検に伴う停止計画も流出",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDdyNlZsaU9oQW96MHVuNmNPZllOaDdaVTJyNHNaRUNiWDB2VW1uQlhyWWttUjlKWXhtcWUydWxrX052UEhqU0tmZnhGaG5CbDlsVTBhd0sxakZxZGl0MHdaQXhHT1FVdWJ0Q2ZTOThGcGlmZmo5S1BEc21BcHlPUGQ3TGpLWnU2ckktRmZpNXZtZ1ZiXzVzdnc3SGhXaXp5eTV6NzF0MUJZbDlPU0Jfd25BMG5KUGc?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "5954b310e918",
       "date": "2026年12月9日",
