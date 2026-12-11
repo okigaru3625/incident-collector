@@ -1,8 +1,85 @@
 {
-  "lastUpdated": "2026年12月11日 14:00",
-  "lastUpdatedISO": "2026-12-11T14:00:57.024182+09:00",
-  "totalCount": 277,
+  "lastUpdated": "2026年12月12日 07:42",
+  "lastUpdatedISO": "2026-12-12T07:42:03.702927+09:00",
+  "totalCount": 284,
   "incidents": [
+    {
+      "id": "484ab27b065d",
+      "date": "2026年12月11日",
+      "title": "【速報】NTT西日本が大学などに提供する「証明書発行サービス」停止　学生の証明書など漏えいか　不正アクセスの可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb0xRa3lQNE5GR3hqU2JyWmdNQUZNU1BrQlJvWWtCaWplX01ON3F5THY3QUthZ0dMcnJKMFBxRThLcVFDeE5nMUhvYjhjNFZKY3lBOVRDbjhOMzlIOE5NMEpWMnNITmdsRXRTYzE1THZZZGFlWVJTdHNtMXVheElzcFNFQ2F4cF9haFcyTDg5UW1Lc1hxZ21PZ3dOQ09DWUVDX1M1azVHYURZTDdzZTNRbHVET2pRTVlsSWVIQ0JaSjk5OW5QVWx4WtIBgAFBVV95cUxOMDBQQlRhYVRWVmFJUVU5SUlTUHktRFk3SWl2M2FwbVZZbzFHa3V4UUhzc0JGREdUbkN1WWZxTkNiMWlBZEdSb3N0emFqVGRIb1dqeXU3c0xiazdWaEZPcWZzdGM1Q3hZaHkzQUZvRHRfWklhSW1teXRmVDl4SDNueA?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "ae3fa1068181",
+      "date": "2026年12月11日",
+      "title": "【速報】NTT西日本が提供する「証明書発行サービス」に不正アクセス 大学・専門学校が発行する在籍証明書・卒業証明書などが漏洩した可能性（関西テレビ）",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWXdWVG16dVp0NWIteTdPQlIyaHBtaGUzN2VOWVh6VDhQSjYyTWxNRFlhczZ3ay1IRkN0TWVZRlFVMHdTVWpMbFh6TVU2Q3QwZnRZYUlNcjhjSTcxUHZsSTAxbzNjOWsyYlFWcVZibnpGUzl6SjVacHBVNGpGSWVGY3ZXZjlBa05DaEVPZFV3?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "be39547b7f31",
+      "date": "2026年12月11日",
+      "title": "大学証明書、不正にダウンロードされたか NTT西がサービス停止 [情報漏洩・個人情報流出の最新ニュース]",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iMEEyaC1wM1lmUi1GSnpMX0czRTJhWjNXSUUyWXlaaTdSLUdiamN2YzFjUEt6SnFVSENnZFVJcW1qSTFXSlItdVlPbzIxUjRDLVdIb01IVEFqUkJtTmJ0aGFoZTc4a28?oc=5",
+      "source": "Googleニュース（朝日新聞）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "1adce49a6285",
+      "date": "2026年12月11日",
+      "title": "NTT西、学生ら証明書漏洩か　発行サービスに不正アクセス可能性　京大など191校利用",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFJPc0loMHNBRjR4aDJ6ZkpUbnlHSWRqMjdxdkJZaE92UXB4aWlFRHhVamFuMHFhSDlPUXJ2ZkV2dC1pOGo2YmxwOE1QSWFSaG1NenJDYS1vUjNBZ0tvYmstRURjLWpPODEycjNWX0xRT2NtaGh1dzRNQldmOFZxclVkcUhQb3dsUGJiSmVRRGZsRVRi0gGUAUFVX3lxTE9IUk9zSWgwc0FGNHhoMnpmSlRueUdJZGoyN3F2QlloT3ZRcHhpaUVEeFVqYW4wcWFIOU9RcnZmRXZ0LWk4ajZibHA4TVBJYVJobU16ckNhLW9SM0FnS29iay1FRGMtak84MTJyM1ZfTFFPY21oaHV3NE1CV2Y4VnFyVWRxSFBvd2xQYmJKZVFEZmxFVGI?oc=5",
+      "source": "Googleニュース（Infoseek）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "d985c56bf95e",
+      "date": "2026年12月11日",
+      "title": "NTT西日本、大学向け証明書発行サービスで不正アクセスの可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNVmFSLXltaGhCZUdzdFF2YkpZUFZoY2VTQnBYYmVYVW1yMTR3YXllMjdGS2ltMWZIcjdrYWZHaUZQczFsLXF4UXlIQjZTSlNwdWsxb0c4c0lqMWRPdjFQMy11bHI5TXZVSTZwVA?oc=5",
+      "source": "Googleニュース（日本経済新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "77660489cb2f",
+      "date": "2026年12月11日",
+      "title": "和光大学でメールアカウント乗っ取りの疑い、フィッシングメール598件を配信 最大967件の個人情報漏洩の恐れ",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVlqZHpNUnhSUEtYZU80Z3dCZlJpbmZKQ2ZnZ3hLQjk4bnhiWWo5STV5UzRUekJwSEQtNHhlanQtQlRPR3VnYkJvTUIzeTc0T1hPX0RzSjNoZWxxb3RkSkNNY1Q1aGhMaThwS3RFNWlKemdHX1VxcEZmeTZQVkhEM2trUmFfOHJZbFFfNGU0MW9oNFZmdmc3WGVBbTQxMDRkaWc?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "フィッシング",
+      "color": "purple",
+      "scale": ""
+    },
+    {
+      "id": "3268f1b40484",
+      "date": "2026年12月11日",
+      "title": "ＮＴＴ西日本　大学などに提供する「証明書発行サービス」で情報漏えいか　サービス緊急停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3RZcGZUaGlQVHNLcmUwd1JWWld1WlZwV29BcklBRm00ejVHUS1zODh4bGZaTG84Uy1QNDExNFdjQVBmeTVxY1FMSjdTdjIyNy00YkJvN29kMHVMTWg3OXZuNmJJd3VPVlp5OTRiY1ZPOHFfUjlGckxQX0lybERWUkxDTUwzTEVQTXJNbtIBf0FVX3lxTE5uaTRTWXVkTTZiY3VPRmFNdnRuRnhIUmZIZExuWnFFLUxPUjliOEZQb3VNT18zZkQwZ0JKMHFFdVBDUGMwNmlONG5oVEk0SFFfUnFFZElaQ0RlZDBuaVQ1TXFMTnJWYVE2aEZJVmhVR1lsNWlnRkVBZHZuS0VXYTg?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
     {
       "id": "057b51a7d973",
       "date": "2026年12月10日",
