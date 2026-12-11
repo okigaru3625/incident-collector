@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月10日 18:08",
-  "lastUpdatedISO": "2026-12-10T18:08:58.893213+09:00",
-  "totalCount": 275,
+  "lastUpdated": "2026年12月11日 14:00",
+  "lastUpdatedISO": "2026-12-11T14:00:57.024182+09:00",
+  "totalCount": 277,
   "incidents": [
     {
       "id": "057b51a7d973",
@@ -32,6 +32,28 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDdyNlZsaU9oQW96MHVuNmNPZllOaDdaVTJyNHNaRUNiWDB2VW1uQlhyWWttUjlKWXhtcWUydWxrX052UEhqU0tmZnhGaG5CbDlsVTBhd0sxakZxZGl0MHdaQXhHT1FVdWJ0Q2ZTOThGcGlmZmo5S1BEc21BcHlPUGQ3TGpLWnU2ckktRmZpNXZtZ1ZiXzVzdnc3SGhXaXp5eTV6NzF0MUJZbDlPU0Jfd25BMG5KUGc?oc=5",
       "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "970c9c7cf574",
+      "date": "2026年12月10日",
+      "title": "受験情報サイト「インターエデュ」にサイバー攻撃、子どもの情報を含む最大11万9,561件が漏洩 終了済みサービスの利用者も対象|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQlllVWlQb0x6OXRMcGUxSzJqWUxyU1N4LUljTlk3a0FJZUVoX3BjaEo2SXNlNGFkLVZHV2xMaEpXaUtENF9yTFZqVE5QWkh2MExOY2Y1N3BYeGxhUGVBckx0WlIxTm5CUklHWThHeVF5bXFjN2dtS29WOWJ5TnhRNHlHX3NCektrUUxSemN2dkUzUkNtUkNBcA?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "b0d36fc43075",
+      "date": "2026年12月10日",
+      "title": "受験情報サイト「インターエデュ」に不正アクセス、最大約12万件が流出 子どもの情報も含む、ena運営の学究社の子会社",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GVDZtWWZSQ0xocWZKcE5DdUhiV0ZNWjV5TmFqOUcyRXpfUGhYeDFJdjRlQWNpYjhSWFhvX3BOY3BLRlh6ZF9oR19DUVRDeDA1d3VOVDFvdFF3bW1NUFkzQTd6Ymh3OFRyQUpTTVJmWUJYR2pwdXdLaEZ1Z3Y?oc=5",
+      "source": "Googleニュース（https://mediadogs.jp/）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
