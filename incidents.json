@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月12日 07:42",
-  "lastUpdatedISO": "2026-12-12T07:42:03.702927+09:00",
-  "totalCount": 284,
+  "lastUpdated": "2026年12月12日 22:04",
+  "lastUpdatedISO": "2026-12-12T22:04:49.361016+09:00",
+  "totalCount": 287,
   "incidents": [
     {
       "id": "484ab27b065d",
@@ -136,6 +136,17 @@
       "scale": ""
     },
     {
+      "id": "c76e604d4dd9",
+      "date": "2026年12月10日",
+      "title": "東邦大学、委託先スカラコミュニケーションズへのサイバー攻撃で最大5万件強の個人情報漏洩の恐れ 診療相談やイベント申込情報も対象|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUGxrNHpsSGJtVlVvWnF3MnBOVTdCaENGT1BOeU5vZDNEb003dlZJcXNjdHV5d1ZpR21pek5vLW96Wm10WTNzeG9yaWtvMFZ2QmtsS0pZc0gtTkdOSEw5cEVhNno5ZDRPYkY1SGZHZnR0YzI5RXVHUW1IcGVZWlYtb0gyMGJtdHBSRFJFSGZGX294UGRQWWxleENYUXdlMWVD?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
       "id": "5954b310e918",
       "date": "2026年12月9日",
       "title": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
@@ -175,6 +186,28 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFRDBDMEVuR3pnakxpam5pSjZqbnlNN0xLTm0xNVgwT2NoaUY3MDZ4eHptZ3FoNGIxT3RyNkx1N1lDd0s0OFhreXVGRU1fMmQ1VUFj?oc=5",
       "source": "Googleニュース（ZDNET Japan）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "28023b166732",
+      "date": "2026年12月9日",
+      "title": "九州大学、安否確認システム「ANPIC」のメール配信委託先への攻撃で28,699人の個人情報漏洩 Studioでも4人の情報漏洩の恐れ|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOblJadHEtX3JxLUs0Z3Nmc2czSnpOakpmT01Jb2ctNzZCLXB2eUI3ZkxIeENfN3JQZUxXUE9LaDF4RTJRVy1WWXY1QmRMVzBITXFOcHZPamRZWnhpQzJWUU43UnpwM2RHZ3B3OWpqaFV0eWkyUHVNallBak5oWE13QTQ4c0hNR0RLSktrT2Q4dnBfdmlEUjRSc2Z6Tkl5Wl9vaEtGbTA1RQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "364eb43b104c",
+      "date": "2026年12月9日",
+      "title": "立正大学、メールアカウント1つに不正アクセス 学生等275名の個人情報を含むメールが閲覧された可能性を否定できず",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02S2pManc4ZEdjSXUtN3lYb01NbF9wS2FZRjJCX2JMdFVudkVCVVMwUlNHOFpuNmdPUExmeEZocGNEMU1oREtiaTlCek5TeERoUTVnc3ctRUtPTjgxdWpLMW5EekxWaHVrZ0gyaDhCa0tIZw?oc=5",
+      "source": "Googleニュース（london3.jp）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
