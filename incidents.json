@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月12日 22:04",
-  "lastUpdatedISO": "2026-12-12T22:04:49.361016+09:00",
-  "totalCount": 287,
+  "lastUpdated": "2026年12月13日 14:47",
+  "lastUpdatedISO": "2026-12-13T14:47:18.118192+09:00",
+  "totalCount": 289,
   "incidents": [
+    {
+      "id": "379ed907ff0e",
+      "date": "2026年12月13日",
+      "title": "江東区、区立保育園27園で延べ9,797件の個人情報漏洩 ユニファが利用する「KARTE」へのサイバー攻撃で児童の生年月日も流出|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2xJdlhfNFFMRHlzZVNRdnJsTkE0Z2FvS2ZTVUxmNGYwRWJiWGZ3T2FvdDEtX0lhODFCRDRiU1g4c1hyc0xIb2dJNmdYZmpBNVFqNThIZVV6Y2Z3V3FJV09YdHQwai1Za0ZHT1NkMGlNRnVUQXFueVZJbWZUVkJWbExrOHVzdXNmR2dnd2NacldTVWs2QUh1aW8wSXluOUZUQ3VyR1RWWQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "484ab27b065d",
       "date": "2026年12月11日",
@@ -75,6 +86,17 @@
       "title": "ＮＴＴ西日本　大学などに提供する「証明書発行サービス」で情報漏えいか　サービス緊急停止",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY3RZcGZUaGlQVHNLcmUwd1JWWld1WlZwV29BcklBRm00ejVHUS1zODh4bGZaTG84Uy1QNDExNFdjQVBmeTVxY1FMSjdTdjIyNy00YkJvN29kMHVMTWg3OXZuNmJJd3VPVlp5OTRiY1ZPOHFfUjlGckxQX0lybERWUkxDTUwzTEVQTXJNbtIBf0FVX3lxTE5uaTRTWXVkTTZiY3VPRmFNdnRuRnhIUmZIZExuWnFFLUxPUjliOEZQb3VNT18zZkQwZ0JKMHFFdVBDUGMwNmlONG5oVEk0SFFfUnFFZElaQ0RlZDBuaVQ1TXFMTnJWYVE2aEZJVmhVR1lsNWlnRkVBZHZuS0VXYTg?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "6352e3819927",
+      "date": "2026年12月11日",
+      "title": "ＮＴＴ西日本　全国１９１大学が導入する「証明書発行サービス」で情報漏えいか　サービス緊急停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmaW9ZYnZqQWVZMUJvZWo1MlBPNlhuRFhia2lPTzlCUGYyMEQtenZ0dV9ibXNhVzdFcVZxeGxtTTlQd0tPaVlyRThTNDlWanlKVmxsay1KSW1rLTR2eEtTMnVud3Z1U1BoU2pEbzdtM3I1TlpQNGZGUDRR0gF_QVVfeXFMTm5pNFNZdWRNNmJjdU9GYU12dG5GeEhSZkhkTG5acUUtTE9SOWI4RlBvdU1PXzNmRDBnQkowcUV1UENQYzA2aU40bmhUSTRIUV9ScUVkSVpDRGVkMG5pVDVNcUxOclZhUTZoRklWaFVHWWw1aWdGRUFkdm5LRVdhOA?oc=5",
       "source": "Googleニュース（ｄメニューニュース）",
       "category": "情報セキュリティ",
       "color": "gray",
