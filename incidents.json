@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月13日 14:47",
-  "lastUpdatedISO": "2026-12-13T14:47:18.118192+09:00",
-  "totalCount": 289,
+  "lastUpdated": "2026年12月14日 05:40",
+  "lastUpdatedISO": "2026-12-14T05:40:07.642754+09:00",
+  "totalCount": 290,
   "incidents": [
     {
       "id": "379ed907ff0e",
@@ -9,6 +9,17 @@
       "title": "江東区、区立保育園27園で延べ9,797件の個人情報漏洩 ユニファが利用する「KARTE」へのサイバー攻撃で児童の生年月日も流出|セキュリティニュースのセキュリティ対策Lab",
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2xJdlhfNFFMRHlzZVNRdnJsTkE0Z2FvS2ZTVUxmNGYwRWJiWGZ3T2FvdDEtX0lhODFCRDRiU1g4c1hyc0xIb2dJNmdYZmpBNVFqNThIZVV6Y2Z3V3FJV09YdHQwai1Za0ZHT1NkMGlNRnVUQXFueVZJbWZUVkJWbExrOHVzdXNmR2dnd2NacldTVWs2QUh1aW8wSXluOUZUQ3VyR1RWWQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "0f83f2ed7055",
+      "date": "2026年12月13日",
+      "title": "NTT西日本の「証明書発行サービス」にサイバー攻撃の疑い、学生・卒業生の証明書が漏洩の恐れ 京都大学など全国191校が導入、在学生約116万人が利用対象|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1UwbUtpRjdjUElya2xVWDZ2UmJabmhIX3Jlb0R2TjlvSkw3Tk1JNXVDSC1FZERYbVNXazhlNUlBdW1INVVPWkQ4WGVDd25NU2FwaGlScjJENE9ReFJXaUVtN2ZtdzJPOUswTGRHaEU4MXJiamtjb3hnc01tLUJ4aFFPXzEyWnlTbVlaX3RibVdQS3JxSTZwQk9MNVA0N2pZT2JFY0dBejJUSFZfdkE?oc=5",
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
