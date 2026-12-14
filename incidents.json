@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月14日 05:40",
-  "lastUpdatedISO": "2026-12-14T05:40:07.642754+09:00",
-  "totalCount": 290,
+  "lastUpdated": "2026年12月14日 18:17",
+  "lastUpdatedISO": "2026-12-14T18:17:31.405509+09:00",
+  "totalCount": 291,
   "incidents": [
     {
       "id": "379ed907ff0e",
@@ -23,6 +23,17 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "d131870ae5d6",
+      "date": "2026年12月13日",
+      "title": "高校生が鍋島小で情報モラル授業 佐賀商業高校の生徒6人が講師、「個人情報は自分の宝物」と呼びかける 佐賀市",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTeFNHSURqVkpSRGRMZDNINTk5cnEyM3F4ZUItazNFUGttcTV0V2cyLXBQa1NkNF9tWVYxS0ZxNTZuR1FQMFdBeTB5U2FuUGhvaHh2U3BiY2c0aVVZQy1aeWRqUExRMkI0azlycXl6bVdLWk11RHlZ?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
