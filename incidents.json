@@ -1,8 +1,52 @@
 {
-  "lastUpdated": "2026年12月14日 18:17",
-  "lastUpdatedISO": "2026-12-14T18:17:31.405509+09:00",
-  "totalCount": 291,
+  "lastUpdated": "2026年12月15日 18:12",
+  "lastUpdatedISO": "2026-12-15T18:12:25.192633+09:00",
+  "totalCount": 296,
   "incidents": [
+    {
+      "id": "0d33d1bf6cd4",
+      "date": "2026年12月15日",
+      "title": "教育DX推進に向け3団体が関文科相に情報セキュリティ強化を提言",
+      "description": "全国ICT教育首長協議会、日本視聴覚教育協会、日本教育情報化振興会の3団体は11月30日、文部科学省を訪問し、関芳弘文部科学大臣に「安全・安心な教育DXの一層の推進に向けた教育情報セキュリティ対策の強化に関する提言」を提 […]",
+      "url": "https://www.kknews.co.jp/news/20261215o04",
+      "source": "教育家庭新聞",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "852d9535215e",
+      "date": "2026年12月15日",
+      "title": "昭和女子大学でランサムウェア被害か、個人情報漏洩の恐れ DNSや認証システムに影響",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkduWTRYZ1pvSi1xTU1qVVF5MmlNWTl4cGR4ZmZvUTAzdTktai1lQ0xQYkJuSGtNZUU2aG5HVTA1RWVtQTVSREpYc3hQajljODNUWWNLV0JsVnUxTDVLb19iS1lWT3R4eUtOcTlSZEtwdUF2eEFfakgwWjZJaUNjS1ZrcEsxMXhQYlZBR0xUZmVCMFRHR1ZKMjdWZXVJYTQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "ランサムウェア",
+      "color": "red",
+      "scale": ""
+    },
+    {
+      "id": "3fe57d4fc26b",
+      "date": "2026年12月15日",
+      "title": "教育情報セキュリティ強化へ、3団体が財政支援など提言",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3anhkdlRBaUI5ZWdkVmc2SU8tM00zVF9Lbk5MUGNvZ3lKZGUxamd4czRWR1hzUnZnRWhxejhlV3RVYldPd1ZiVDN1RWdYMm5MaXBHRTJuTzRoWXpHYktLRFdrWjZDQQ?oc=5",
+      "source": "Googleニュース（リセマム）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "593f801e6169",
+      "date": "2026年12月14日",
+      "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
+      "description": "NTT西日本は、大学などに提供している証明書発行サービスが、第三者によって侵害された可能性が高いことを明らかにした。証明書が外部に流出した可能性があるという。",
+      "url": "https://www.security-next.com/194161",
+      "source": "Security NEXT",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "379ed907ff0e",
       "date": "2026年12月13日",
@@ -122,6 +166,17 @@
       "source": "Googleニュース（ｄメニューニュース）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "0e60b43d71e0",
+      "date": "2026年12月11日",
+      "title": "岩手県金ケ崎町、町立認定こども園で使う「ルクミー」の外部ツール「KARTE」への不正アクセスで保護者のメールアドレスと園児の生年月日 112件分が漏えい",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xbEhobVVzUW45a0JxQ2I2MGZrYXhMbFVkRFFFenpyUHJTRElTOWd0cVJXTVhvRmpYT3RONUh2aDNqYUtwWDVMc21aME9KZ3JxRHZxZ0t2UjVUUHZqWWhDeno2NkNjdG1Hb3RSdFhlYkNpaGdWZmwzb2lpWlRoM1E?oc=5",
+      "source": "Googleニュース（london3.jp）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
