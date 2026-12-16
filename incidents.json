@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月17日 01:30",
-  "lastUpdatedISO": "2026-12-17T01:30:40.321344+09:00",
-  "totalCount": 302,
+  "lastUpdated": "2026年12月17日 08:39",
+  "lastUpdatedISO": "2026-12-17T08:39:32.508662+09:00",
+  "totalCount": 303,
   "incidents": [
+    {
+      "id": "750b7d6d0e67",
+      "date": "2026年12月17日",
+      "title": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWFVCWU1JM0h2S3BvWDMtbUNZT3VHSEtwYTdZeWNRY3JvMGNXQnZfclBuZWxfeVZrS2hXVVVETVBINE9YdXNxRUVFS0NXQWhlSDJSemcxV3l1M3VsYUU1WHhneThlSGV4ejJoTw?oc=5",
+      "source": "Googleニュース（ScanNetSecurity）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
     {
       "id": "d0b54ba735bf",
       "date": "2026年12月16日",
