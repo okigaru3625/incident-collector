@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026年12月15日 18:12",
-  "lastUpdatedISO": "2026-12-15T18:12:25.192633+09:00",
-  "totalCount": 296,
+  "lastUpdated": "2026年12月16日 14:25",
+  "lastUpdatedISO": "2026-12-16T14:25:45.699128+09:00",
+  "totalCount": 298,
   "incidents": [
+    {
+      "id": "d0b54ba735bf",
+      "date": "2026年12月16日",
+      "title": "日経HR「キャリエデュ」「社会人基礎力診断」で個人情報漏洩を確認 氏名・住所・勤務先・在籍学校名などが流出",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejhWUjc0UGZLbl9DMVBtbmpqUWpyZmVPY0t4ZzJOSmdTNHRlOFhrYzJkUWJvSjVhVGg2MzN6VlhOVy1lZnZBaEJrRUk0aUo5d3c3NXVQMC1fU2Vtb0ZBQWNhRDdBaE9tcUZGbmQ0akdZTnlGVnhUZkJDMGl5NHlWN1lkNklhTWp2aG5JT0pEd0E?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "a9efa3541100",
+      "date": "2026年12月16日",
+      "title": "千葉県立保健医療大学、WindowsのIISへの攻撃で卒業生と保護者の個人情報漏洩の恐れ NemesIIS（CVE-2026-142748）との関連は不明|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR29iTWxqajR3bWlRNW4zSWdWTTFfRzFYWUlYejExVHZ4WXlYWFZyR1VackloRTFOQlBTeWdFVDhCT1EyVmF6NXJ2R01UWHNQRS1LOHVkOG96VEsyRkhvVGp2d29jOXRnV21rLXRoOFoxMjVJemV6SG1aX0RjT0pZWjJnQkE3MDNIQkNYRk9pbVF4YXV3LWZ0dW0zSGs0UzhkY2dESW9vYWN2am16SDhj?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
     {
       "id": "0d33d1bf6cd4",
       "date": "2026年12月15日",
