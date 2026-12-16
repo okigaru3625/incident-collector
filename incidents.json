@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月16日 14:25",
-  "lastUpdatedISO": "2026-12-16T14:25:45.699128+09:00",
-  "totalCount": 298,
+  "lastUpdated": "2026年12月17日 01:30",
+  "lastUpdatedISO": "2026-12-17T01:30:40.321344+09:00",
+  "totalCount": 302,
   "incidents": [
     {
       "id": "d0b54ba735bf",
@@ -23,6 +23,50 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "88a39546c9c4",
+      "date": "2026年12月16日",
+      "title": "藤田医大で個人情報漏えい恐れ 在学生や受験生、卒業生約2万件",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1S1h2YXZFTTRXQlZXbnNvcmVBdklJTmRIR2E2WjRkRk9DczVYWFdOZUhLMmhTZU5sZVdFMldkVFZEMUJBZ3BCaFh4Yl84U0piOGI5TlViMHk3U3lqYjNr?oc=5",
+      "source": "Googleニュース（ライブドアニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "8e0680140318",
+      "date": "2026年12月16日",
+      "title": "広島市安佐北区の児童館でパソコンサポート詐欺発生 個人情報流出は確認なし",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xd2p1QlpkVmFUME9DVml3ck12Qkg1R0NlNHVnTDJ6Um5YbWJNeU5mOVJpYTVoR04yRFZaSi1kbkNuTzFQNkFrZXc5VjRZMzlhV2NIQ1lCeGxQUQ?oc=5",
+      "source": "Googleニュース（中国新聞デジタル）",
+      "category": "フィッシング",
+      "color": "purple",
+      "scale": ""
+    },
+    {
+      "id": "e06a0e6c6a4e",
+      "date": "2026年12月16日",
+      "title": "長野市の児童生徒18人、氏名漏えい 給食費支払い管理サーバーに不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MeUNkcDdMSkxUMlNJY2NrLVo1OXlER0k2T0hQN19QZGxsdk0xN3lfaHgxeG5tcEt2d3Qyd2JIeXB3OGxYUUNNQVkzWGpvbzRiOWdJblhzS3Fudnl4MDEzUFQyWGpRNUs5eUF3dkg1VHA?oc=5",
+      "source": "Googleニュース（信濃毎日新聞デジタル）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "52878ab8ecff",
+      "date": "2026年12月16日",
+      "title": "藤田医科大学に不正アクセス、個人情報2万件漏えいの恐れ 受験生や在学生など",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNRlBSNURLMm9RYk5jV0FCT0xaWVBuMGl2QkhmNkRlMXk0Yk5sMUYyVGJJN1Z4Y1lfbzRnZVliMHJwVXRwTTBKeXBjVQ?oc=5",
+      "source": "Googleニュース（47NEWS）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
