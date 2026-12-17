@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月17日 08:39",
-  "lastUpdatedISO": "2026-12-17T08:39:32.508662+09:00",
-  "totalCount": 303,
+  "lastUpdated": "2026年12月17日 12:59",
+  "lastUpdatedISO": "2026-12-17T12:59:38.635256+09:00",
+  "totalCount": 305,
   "incidents": [
     {
       "id": "750b7d6d0e67",
@@ -10,6 +10,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWFVCWU1JM0h2S3BvWDMtbUNZT3VHSEtwYTdZeWNRY3JvMGNXQnZfclBuZWxfeVZrS2hXVVVETVBINE9YdXNxRUVFS0NXQWhlSDJSemcxV3l1M3VsYUU1WHhneThlSGV4ejJoTw?oc=5",
       "source": "Googleニュース（ScanNetSecurity）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "d1d17450f36c",
+      "date": "2026年12月17日",
+      "title": "【会見詳報】県立高校教員が修学旅行でリュック紛失 学年226人全員の個人情報流出か 県教委が謝罪 広島",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX25HbXk2NUNIUzNBaEt3UzRkaENjVUwxWWpHVWtsN1JkRHJCeGdhUEZ4NFFhMldUQlNLNkV1TW1oYW10V0lTektPYnItMHlBTHZyMTdCaDNuZHR3dERzbHRmOA?oc=5",
+      "source": "Googleニュース（TBS NEWS DIG）",
       "category": "紛失・盗難",
       "color": "amber",
       "scale": ""
@@ -76,6 +87,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNRlBSNURLMm9RYk5jV0FCT0xaWVBuMGl2QkhmNkRlMXk0Yk5sMUYyVGJJN1Z4Y1lfbzRnZVliMHJwVXRwTTBKeXBjVQ?oc=5",
       "source": "Googleニュース（47NEWS）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "8b1b2ea7a2d1",
+      "date": "2026年12月16日",
+      "title": "「高校教員マイページ」関連サーバーへの不正アクセスについて（お詫び）",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4waENUaUlnSlVlU0tjQnR4R2tkRlNZVEU3VWRGM1EtRjdNS2dZNngyYmdaSmQ3WWt2QV9BTzJxb29KTHFmbHRpemg2LUgyM2xwQml2NnBLU0NfbVE?oc=5",
+      "source": "Googleニュース（東洋大学）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
