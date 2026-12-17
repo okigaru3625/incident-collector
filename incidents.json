@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月17日 21:08",
-  "lastUpdatedISO": "2026-12-17T21:08:14.192610+09:00",
-  "totalCount": 309,
+  "lastUpdated": "2026年12月18日 04:28",
+  "lastUpdatedISO": "2026-12-18T04:28:53.107296+09:00",
+  "totalCount": 314,
   "incidents": [
+    {
+      "id": "9c3c8f972a07",
+      "date": "2026年12月18日",
+      "title": "樹仁大学で個人情報流出、7700件超",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xa2o1RnBjd0ZmWE9tem5FYnl4Y1dZZUp5VHRDYXRZV19xeEg3c0FrN1RtMzNmQXpURUtqa2d4TURibXQteHc?oc=5",
+      "source": "Googleニュース（NNAアジア）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
     {
       "id": "750b7d6d0e67",
       "date": "2026年12月17日",
@@ -65,6 +76,50 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHZlMFhaVjJxaDRJZkFlT2hhZThRV1NPRDFDR2NpWlVadEV3WGlhRl9GU0c5UkY3bWg4cVVCU3RXVXF6RTJYanRVOHpwdkVvTl9LV2hneUdYN2J5NEotYmVsNzlBUmRlNklNcG5uSXhYblpqTW1tNU5WM0psQmtRMEx0ZVFzWXVHZUp0VmdhdVhIaGIteGNHSVNqOFdpdw?oc=5",
       "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "089c049af21b",
+      "date": "2026年12月17日",
+      "title": "電算システム、不正アクセスで９０００件超の漏えいの恐れ　岐阜新聞の中学３年模試６４人分の情報も",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWh4WG5KSzRxNjNMS3ZzT2ItMjNtWGpST3lRSDJ4bGRaTUVRODU0Q1JGT0Vza21aaGpDSlNqRzNEYmczazlHX3lHQy1aaWZUVGZabThnekt0bnJ3TVBKUEZKOEo4WTZMTXpMcnFDUTFXbXJjQjZnYVZBWThfVDE2ekhUaldPalR6VmhpZ05aODRLYmt5Uk9iNGRBVVUxckN0QTZZa0x6OXFRS1VmX1A2Z1A5MnFCZGl3N19FTXlHeHdLWU95Q3BVQjNzQzRLTW5wZVHSAYABQVVfeXFMTjdhRjh5bjI2WWJ0aVpLMk9xeXRJTVRfNl9ZaGRROV9VUHBxVWhid0YzNjJ1UG8yOVl1anRSQ1FpQ2FhMkV4MnV2clRuYTlQdDBqMzl5alhPQ3o1eHVEVUVfa2hZUTNiQjFmSUROUnVtcGNWblRWYVNDZ1h3Ul8xREo?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "5049b62e5f83",
+      "date": "2026年12月17日",
+      "title": "札幌・桑園自動車学校 不正アクセスで予約システム停止 個人情報閲覧か",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KLTM1Y2w0MGZqMDk2Z1V0NlliWkVseWJHc3dUSU5HNVYtZUVyZkpuZ1pkYUpFT29hRGZUa2Rpbzluc05JSmRFZmM0RkJqQ2hySXdDaUZvYzVnQQ?oc=5",
+      "source": "Googleニュース（北海道新聞デジタル）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "7d96dd7e1c8d",
+      "date": "2026年12月17日",
+      "title": "自動車学校の「教習予約システム」に不正アクセス システムを停止し原因を調査中 桑園自動車学校 札幌市",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXRxTHI4QVVBVXh2MFd3WHF2eDhHeVllOEJQU2FYQ2tweXdFUWI2SkJ0OElzdVhyZFUxVmVNWXA5NXhsSEpuWXBPUG1CcFgxTE9qbUQyai1lT1NtT2NQS0hyYTBIUnNSTVpkLVJKdWVfOEt3UnRvUGhKWEQ5M1lQQkNpb2ZwSkI4b3dPU3VB?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "11784af22037",
+      "date": "2026年12月17日",
+      "title": "札幌・桑園自動車学校に不正アクセス 個人情報閲覧された可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pX0xYT051bDUyTUprWjAzMTFsYTVOVUs0MGpPR09OZ3pvNjRhYmV3NnBwenBmX1FzQTBQc1psbDN5NUhUeUFXbUhseVNMc1ZuZ1NoQ2k5MzU?oc=5",
+      "source": "Googleニュース（北海道新聞デジタル）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
