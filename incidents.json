@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月17日 12:59",
-  "lastUpdatedISO": "2026-12-17T12:59:38.635256+09:00",
-  "totalCount": 305,
+  "lastUpdated": "2026年12月17日 21:08",
+  "lastUpdatedISO": "2026-12-17T21:08:14.192610+09:00",
+  "totalCount": 309,
   "incidents": [
     {
       "id": "750b7d6d0e67",
@@ -23,6 +23,50 @@
       "source": "Googleニュース（TBS NEWS DIG）",
       "category": "紛失・盗難",
       "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "6157e3673e7e",
+      "date": "2026年12月17日",
+      "title": "東洋大学の「高校教員マイページ」にサイバー攻撃、高校教員約4,500名・約1,700校の情報漏洩の恐れ パスワードや指定校推薦基準も対象|情報漏洩のニュース-セキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMk9LUjQ3eTFMUFRQLUR0dmxHY1Y2WUJucl9pa0hlbTdUR25GSVZnOEZuSVEtUVFTbmJyWVZDeUhaR3E2ZVVaWEVHYkN1Vk1MS0ExbjZkNXBtT1ZwWGdrNXQwNVRteUw5QXd0RXlvWGNFdUt3MkFsR1h1VVZ5VTZnNWJ6U0ZiUHpKYWVuWEpBbHVqNWFnakRLNlhUNDBGb2JvekgxSjFUNEREU1Y4ekM0dnU4RkotMWpl?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "f0eff844884e",
+      "date": "2026年12月17日",
+      "title": "NTT西日本、大学の証明書12万人分が漏洩 9大学で不正アクセス被害",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTGwtc1N0WUMzaGJHSVdFalhfVThuRkZRcGt2SGRmRDlmdmNET0p0R3ZTLXEtdXBMekFKZHBzZlpGV2ZjWDdPd2Jna1QteFNfaTFNUlFWaWpYSTM2X185d3VkOXZhaDhUMlh0RA?oc=5",
+      "source": "Googleニュース（日本経済新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "ca9aff1a14d3",
+      "date": "2026年12月17日",
+      "title": "12万人分の成績・卒業証明書が流出 NTT西サービス利用の9大学（朝日新聞）",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CcGl1N0lIc2RqaFBxUUJrOXRoa0QweFp0LW11Q2FCRThJN2dwdjJNTTNCMVBjRzNxekY3M3M3QzNJUlZleHl1WlRBRmQ1SWtKempFTWNTSExuekNkZlBGZU0tYlZNbmNtOGVjUTJTV09Va2hHUmY5Z0VyUWlDVFk?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "7b9eb6a58885",
+      "date": "2026年12月17日",
+      "title": "大阪医科薬科大学、教職員・学生9人のメールアカウントに不正アクセス 約1,000件の不審メールが送信される",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHZlMFhaVjJxaDRJZkFlT2hhZThRV1NPRDFDR2NpWlVadEV3WGlhRl9GU0c5UkY3bWg4cVVCU3RXVXF6RTJYanRVOHpwdkVvTl9LV2hneUdYN2J5NEotYmVsNzlBUmRlNklNcG5uSXhYblpqTW1tNU5WM0psQmtRMEx0ZVFzWXVHZUp0VmdhdVhIaGIteGNHSVNqOFdpdw?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
