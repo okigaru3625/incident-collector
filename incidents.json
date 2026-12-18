@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月18日 04:28",
-  "lastUpdatedISO": "2026-12-18T04:28:53.107296+09:00",
-  "totalCount": 314,
+  "lastUpdated": "2026年12月18日 18:00",
+  "lastUpdatedISO": "2026-12-18T18:00:20.817660+09:00",
+  "totalCount": 316,
   "incidents": [
     {
       "id": "9c3c8f972a07",
@@ -12,6 +12,28 @@
       "source": "Googleニュース（NNAアジア）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "f9c0595877d2",
+      "date": "2026年12月18日",
+      "title": "岐阜 旅行会社への不正アクセスで高校生などの情報漏えいか",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SZnpLMnpMTUJzY0lnMXZFZDlRYkZnWVJWZmE3dzM3SUJGOGhmWUVMYW82NGpyRVQxNnBYZDJULVVLMjkyWi1KQWpVbjllY3lYNkZUVW9zME1mdXlSWHBZ?oc=5",
+      "source": "Googleニュース（NHKニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "506eb17ffde4",
+      "date": "2026年12月18日",
+      "title": "共立女子大学・共立女子短期大学、学内ポータル「kyonet」へのサイバー攻撃で個人情報漏洩の恐れ 授業が休講、1日分の課題提出データなども消失|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVDlpUUE2WFdSaHpsNXRYdGxDUFNsRzlLY3JEcWRGR0tDa0kxR1VBRDNNMjhtX2NDRTFvWUpDSldyS3o5cG9tckU0NkZISWxueDE1NDc4ZmNSSm5KeVE1Z2pybVpoV1JJUE5hOFJLZ2prT3B4QXRQZTVzdUp2V3RoYXVhUE5OME1aRGJRZ1ZwaE02aUpLOElRQ1AzVkk5d0V6MEtIaDVXcVpSUWNxWjJBSjByTU9kUQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
