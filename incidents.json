@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月18日 18:00",
-  "lastUpdatedISO": "2026-12-18T18:00:20.817660+09:00",
-  "totalCount": 316,
+  "lastUpdated": "2026年12月19日 00:40",
+  "lastUpdatedISO": "2026-12-19T00:40:21.578834+09:00",
+  "totalCount": 320,
   "incidents": [
     {
       "id": "9c3c8f972a07",
@@ -34,6 +34,50 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "d692b70405f1",
+      "date": "2026年12月18日",
+      "title": "松山大と新田学園が合併発表 少子化や県外流出進む中、学び充実へ（愛媛）（愛媛新聞ONLINE）",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NGQ1WWZOZ2p6eG1TbkRpbFl6d1JiZC0zdGdGVTJpZGZZYnk1anBIVlV1YllhY0lManR5dDhkQW1iUC1hTFZTYndOTkstdUs3ZGw0aU14QlZ2M19sZ09Rd2tucDY4VXdjUl9UWGJ3dXJXOS0tVFNuTGRQOENDYms?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "69d3b0588020",
+      "date": "2026年12月18日",
+      "title": "市立柏高校のメール配信サービス「はなまる連絡帳」で委託先に不正アクセス、生徒・保護者・教職員のメールアドレス1,389件が漏えい",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sc2J4VjBRSUROcWY4UVZNRTl6SmZwVlR4eVRBSk1YYTQ5S1RYTC05cFdid09FNXlYalJPVUNOQ1BVQkNtMFVXSk4zam1XUU0?oc=5",
+      "source": "Googleニュース（柏つうしん）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "318177616deb",
+      "date": "2026年12月18日",
+      "title": "出退勤システムの不正利用を繰り返す 京都府立高校の教師を減給３カ月処分",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXRVJuTnFwbjJNd3N1Qmxnb1FsZjVLd3EwVVhVTEh0ay11ejRpaGs0T081SjJqMkthbjVYdTdLNXlKZ2FRUEdNN0hNeElyRFpGbDFmRW5URVFsYVJ0ZFNEQ0Jn?oc=5",
+      "source": "Googleニュース（ABCテレビ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "8e3041332ec0",
+      "date": "2026年12月18日",
+      "title": "慶熙大で個人情報流出、卒業生や留学生も被害",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSE9rbFVRVFpqSy1EUTA3T2lNdXFwQTVSNTBHY3F1TzZHMFBSWm93WkZydlNPT21FX0ZFczlVdU1FQ21UbFg2ak94MldEQlV4XzJOZ19ZRlFfVEVYeVlPWk1fZFlpQ2Vfak9NNG8zeHlTOW5uOWh4TEZBdmV2eGFPeQ?oc=5",
+      "source": "Googleニュース（Chosunbiz）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
