@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月19日 12:15",
-  "lastUpdatedISO": "2026-12-19T12:15:04.189541+09:00",
-  "totalCount": 321,
+  "lastUpdated": "2026年12月20日 05:44",
+  "lastUpdatedISO": "2026-12-20T05:44:42.274972+09:00",
+  "totalCount": 322,
   "incidents": [
     {
       "id": "b492d5c26de6",
@@ -12,6 +12,17 @@
       "source": "Googleニュース（上越タウンジャーナル）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "398086dc20bc",
+      "date": "2026年12月19日",
+      "title": "岐阜県立高校生らの情報流出か",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10eUV6REVLSUNaaVl0T0d3Smh3NDFEakRTeFhzT3NiUEJZc2o4dXlZRGo2UWRtbExkcWxSQ3lqUW94UlUzRU5heTdiT1ZUNnVrS0Rnandn?oc=5",
+      "source": "Googleニュース（岐阜新聞デジタル）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
