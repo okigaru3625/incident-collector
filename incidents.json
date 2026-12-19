@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月19日 00:40",
-  "lastUpdatedISO": "2026-12-19T00:40:21.578834+09:00",
-  "totalCount": 320,
+  "lastUpdated": "2026年12月19日 12:15",
+  "lastUpdatedISO": "2026-12-19T12:15:04.189541+09:00",
+  "totalCount": 321,
   "incidents": [
+    {
+      "id": "b492d5c26de6",
+      "date": "2026年12月19日",
+      "title": "上越市の放課後児童クラブ連絡用アプリで保護者4842人の個人情報漏えい 「Gakken ID」の不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzNS1mZmZfV0Q4Y21CZzl1bmFVTTJLYllTSDhYdXpYM2d0Rlh6eWV0blE4YkNyUUJITG5rVVB4amdFTzZGTXpnalJUQnpzajI2U3FETw?oc=5",
+      "source": "Googleニュース（上越タウンジャーナル）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "9c3c8f972a07",
       "date": "2026年12月18日",
