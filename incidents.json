@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026年12月20日 05:44",
-  "lastUpdatedISO": "2026-12-20T05:44:42.274972+09:00",
-  "totalCount": 322,
+  "lastUpdated": "2026年12月21日 18:55",
+  "lastUpdatedISO": "2026-12-21T18:55:51.824993+09:00",
+  "totalCount": 326,
   "incidents": [
+    {
+      "id": "cbb5e79c6e71",
+      "date": "2026年12月21日",
+      "title": "【速報】和歌山県立医科大学で経費精算システムに不正アクセス 教職員らの個人情報が漏えいした可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWc0V1QyYXpKeHJxY2NfSVB3SDU4dWtWd2ZmNk9YY0NDNllqTUtva2kwNGZPeU1KMHhYaTZIY1N2UktzUlp0N0QtMDVJamJxX0FYQUhjd3BLU0tOelVxTlJJSUlDR3RHcDV3NEpPQ2pVT2lZQXhSdlBUSTBIQ0RZbHJ3WjhGOG8?oc=5",
+      "source": "Googleニュース（日テレNEWS NNN）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "be8c0d0463cd",
+      "date": "2026年12月21日",
+      "title": "順天堂大学にサイバー攻撃、延べ1万622名分の個人情報漏洩の恐れ パスワードや研究計画・成績も対象、シラバスのリンク先改ざん|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejFJMWsxalBpa093RkppNGJsRTZSUEpkNjM5R0UtS0pCN1gzRHRGSzg4UW5iVm5RTTNsZ2duM2kwRmJWMDBWTG5aMWdXc1Bsd0xnS3RkYS1ZMmszcC1BRV90X19RWjBzUm1YTjFNQlJqWlNhVGFNVmoxNWkySGhBd1lFSDdWY2VIQ3MzWTRqRTZhLXFNR2c?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "b492d5c26de6",
       "date": "2026年12月19日",
@@ -100,6 +122,28 @@
       "source": "Googleニュース（Chosunbiz）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "5b857e2f8f8d",
+      "date": "2026年12月18日",
+      "title": "東京科学大学にサイバー攻撃、約16万人分の個人情報漏洩の恐れ 復元可能なパスワード関連情報や在留カード番号も対象、第2報を公表|セキュリティニュースのセキュリティ対策Lab",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLWY2SkJDZTZuanJlSmhoREhWM2daNFNieTJ3dmdQQVFndlNKa3lyMFNnamRXZmluU0tfdnRzM3RUUU16SVVsT1diRGstYjdabzd3UFJReUhpMG83QldzQ2VDbGZURVViMnhKaUhhYUJoM0tNOFlMUEtLc0NFTTN6MGVSd01yVmhCWVpVVHlraWZGX1QybHRnVHZaTkJWYXpwQjBDQmJLYVJNcVFYSkE?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "abe680c2a597",
+      "date": "2026年12月18日",
+      "title": "神戸市看護大学にサイバー攻撃、開学以来約30年の学生情報漏洩の恐れ 顔写真・成績も対象、告知はJPEG画像",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUp6cUt4YzBhdUM1eDREMHltbEVYOHZ1QS1xaGRxZWtvdHZJSnptTWJmMWtmQjRGZGxULVI1ZGt5NFM0OXpLNW91Z29rYS1Pd3F6cTZKRWZ3WE9fVHJFVklaQTZWaUpxaU5Od0xaUjFOTmlqZ1huazdkZ0tFZE5xNGhlX3FEXzJYRHc4UTZIUEtIcllINU1QZmVhaVpLLVNUSmlsaEI0bWN6Tm9sdFJ2cV9GRlh3SHB6N2Vhc0h6eHV5X3V1aVE?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
