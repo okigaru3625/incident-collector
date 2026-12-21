@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月21日 18:55",
-  "lastUpdatedISO": "2026-12-21T18:55:51.824993+09:00",
-  "totalCount": 326,
+  "lastUpdated": "2026年12月22日 05:37",
+  "lastUpdatedISO": "2026-12-22T05:37:57.797459+09:00",
+  "totalCount": 329,
   "incidents": [
     {
       "id": "cbb5e79c6e71",
@@ -23,6 +23,39 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "73d7e08d47da",
+      "date": "2026年12月21日",
+      "title": "高松市の放課後児童クラブ利用者の個人情報が漏えいか　「Gakken ID」への不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSnk3dkJha1BwbDFqX2UwUXJRMFJjMzBBemd3U2E0YnV6OGVTNEVLd1hFcnRBTDEyM3JrSVdaR3E0RGJOcDFFeWU4cVdOSHZ0V3FDckdVUkVubVVBdjdGNEhzQkxPUzYzcy1ueVFBdXktSmEwcmfSAXZBVV95cUxPMEp5N3ZCYWtQcGwxal9lMFFyUTBSYzMwQXpnd1NhNGJ1ejhlUzRFS3dYRXJ0QUwxMjNya0lXWkdxNERiTnAxRXllOHFXTkh2dFdxQ3JHVVJFbm1VQXY3RjRIc0JMT1M2M3MtbnlRQXV5LUphMHJn?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "9ed6a27df351",
+      "date": "2026年12月21日",
+      "title": "スポーツの有望選手”県外流出”を防ぐには…高校入試の制度変更について意見交換 「中学生が各高校の特色を知る機会を」 秋田（2026年12月21日掲載）｜ABS NEWS NNN",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFZpZy1mWl8wUE9UT0VCbC1hS21HTThZcXNfWkYyUTE0NHB2NTBlejFDa2I4ZlVWTGxza3FtZ2syY1Nvb0NsTm95VzN3TTdtVTNTbFRNckJycFdiUkhreXNiYzhKT1dKZE1fVWVZSnhPaDl3OG5ZRkhIRllfam1oYTZNMzU0ZVU?oc=5",
+      "source": "Googleニュース（日テレNEWS NNN）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "18ffadb7654e",
+      "date": "2026年12月21日",
+      "title": "広島県立6高校で個人情報流出か 生徒や教職員のメールアドレス1994件",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DemtUTjNkOGxTNXI4eUFyVUVJUUFPQ1dNd05yNndHbWF6SG0yUnRMWjFNSHJRVlBTRmxsaXQxNmNvUXFnTjJ2akFTRnpPYmx6Ty1scXBwOS1rQQ?oc=5",
+      "source": "Googleニュース（中国新聞デジタル）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
