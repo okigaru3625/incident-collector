@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026年12月22日 05:37",
-  "lastUpdatedISO": "2026-12-22T05:37:57.797459+09:00",
-  "totalCount": 329,
+  "lastUpdated": "2026年12月22日 18:43",
+  "lastUpdatedISO": "2026-12-22T18:43:26.146512+09:00",
+  "totalCount": 331,
   "incidents": [
+    {
+      "id": "c0ae73dc9ef1",
+      "date": "2026年12月22日",
+      "title": "外国人ら２３４人の個人情報漏えいか 高知県委託の日本語学習支援ツールに不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96ZjU4SE4wb2lFdHlQSkozcDZJOUVjTXUzempCVDNsbXItU0FCeGJGdURlNzJYV0tZZmVBTHN0c3hrYW4tbVZvUWFUZUM2dlFwNG1IU1pIQ3EtUlhiRTdv?oc=5",
+      "source": "Googleニュース（高知新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "cb9652b3afe9",
+      "date": "2026年12月22日",
+      "title": "佐渡市で1215人分の住所や電話番号など漏えいの恐れ、放課後児童クラブ連絡アプリに不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xWXQwQlJkbkFoQnlTdWlxeVdKZG9BRDJ2REZnNWFZR1lmOGgzaGtVY1JyNWVMM1VkQndia2xOTkp1MUlSRWFUbW9oaEhJYTFnY3gtT0xab3liSTh0M0E?oc=5",
+      "source": "Googleニュース（新潟日報）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "cbb5e79c6e71",
       "date": "2026年12月21日",
