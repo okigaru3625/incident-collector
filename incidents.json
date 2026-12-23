@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月23日 18:24",
-  "lastUpdatedISO": "2026-12-23T18:24:18.210970+09:00",
-  "totalCount": 336,
+  "lastUpdated": "2026年12月24日 03:27",
+  "lastUpdatedISO": "2026-12-24T03:27:54.862998+09:00",
+  "totalCount": 337,
   "incidents": [
     {
       "id": "2eac17cfea52",
@@ -43,6 +43,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lYTJMcmFGOERna1plMmY0U1NCZUtBWkZXWE1WMU9SMndsbDkwVG1OQ0dUSTBIUlJINnRTeXUtM0Rfa25PUW9HQ3FVSEYzTVFLNl9PZWhkU1JvMDdwYmhB?oc=5",
       "source": "Googleニュース（NHKニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "d1263256836c",
+      "date": "2026年12月23日",
+      "title": "兵庫県立大研究所サイトに不正アクセス　2508人分の個人情報漏えいか",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkEzaG9CMlAzZmVjZlNzcndzalRHcU1DdEd2TEFoeTBZa3FZNkZ1dVk1anRLeDFkRzVHODFvWlZORW1QWlNPZUlEdk1qOVBqY21XbTl0ZmpzMVh6S3pKMzFBTjRfOW9BWGF4aHRVbGQzM1dfZC1VNU5rWXlNN0I3YlkzT2h1bmZzNHVQVHpDZEtObG5ybWFNM2lSTnZ5ZjJtS2JfQkRhbkdXQUJLZ2I2OWJrMTV1TFFpYnhTc3lldHdqcC1fSzh5Z1B1NlfSAXxBVV95cUxNMUwxSExZUEN2c3RZNWJHNUFoSkRBTzJjR21SSWNOZGxyYTdkbElKYkJXaXpFbUh4cExnRUNvVkRhSWIzWi0yaXdpR0tleHRheWt3bWZlZzI5TVFLR3ZGVUJXQUoydm1XSVJzQjZXTjY2dHVXZWlzSUZTZEpN?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
