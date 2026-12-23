@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月23日 09:54",
-  "lastUpdatedISO": "2026-12-23T09:54:27.941263+09:00",
-  "totalCount": 334,
+  "lastUpdated": "2026年12月23日 18:24",
+  "lastUpdatedISO": "2026-12-23T18:24:18.210970+09:00",
+  "totalCount": 336,
   "incidents": [
     {
       "id": "2eac17cfea52",
@@ -21,6 +21,28 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VbkVWRW1FRDIyd0Q3SWV0WTgtSDNSV0tVM0xyVHlyWTFRTlVJM2FRNHJfN2F2YTlwT0hzaEJDMTFmQUtEb0Q4UWN3bw?oc=5",
       "source": "Googleニュース（北日本新聞webunプラス）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "40dbf8db3cab",
+      "date": "2026年12月23日",
+      "title": "個人情報記載の書類1枚誤って再利用 保育所の“お絵かき”に使われ漏えい 福島・郡山市",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWc1A5VWRkVG43WmlwbUVFVXpHUnQ2U0hMLVBpZC01OXA3YnkySWZ2R2U2czdmTEk5WlFnQlpSWHdTNXFRckkxdVgyMlZlWjhnd2MzajBESQ?oc=5",
+      "source": "Googleニュース（TBS NEWS DIG）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "1d8c8d8f48b1",
+      "date": "2026年12月23日",
+      "title": "東海市の小中学校 不正アクセスで1600件分の情報漏えい 愛知",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lYTJMcmFGOERna1plMmY0U1NCZUtBWkZXWE1WMU9SMndsbDkwVG1OQ0dUSTBIUlJINnRTeXUtM0Rfa25PUW9HQ3FVSEYzTVFLNl9PZWhkU1JvMDdwYmhB?oc=5",
+      "source": "Googleニュース（NHKニュース）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
