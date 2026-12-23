@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026年12月22日 18:43",
-  "lastUpdatedISO": "2026-12-22T18:43:26.146512+09:00",
-  "totalCount": 331,
+  "lastUpdated": "2026年12月23日 09:54",
+  "lastUpdatedISO": "2026-12-23T09:54:27.941263+09:00",
+  "totalCount": 334,
   "incidents": [
+    {
+      "id": "2eac17cfea52",
+      "date": "2026年12月23日",
+      "title": "山口県の県立高で生徒の支援計画１人分紛失",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05WGNmSk1peGFJX191LURSVTJmNFhLWUtUZkpZYkxZUHI0YXBCbUF5anExVWY0cVhiY1hlWWVNRkVNZlhScDVsdmpZbFByVGlkbWNiMXR1Z1YwM19kRzFUY25PU1Q1Y0pFWGc?oc=5",
+      "source": "Googleニュース（山口新聞 電子版）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "a40fed6313e9",
+      "date": "2026年12月23日",
+      "title": "＜経済回顧２０２６＞（２）不正アクセス ＡＩ悪用、危険性身近 個人情報大量漏えい",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VbkVWRW1FRDIyd0Q3SWV0WTgtSDNSV0tVM0xyVHlyWTFRTlVJM2FRNHJfN2F2YTlwT0hzaEJDMTFmQUtEb0Q4UWN3bw?oc=5",
+      "source": "Googleニュース（北日本新聞webunプラス）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "c0ae73dc9ef1",
       "date": "2026年12月22日",
@@ -21,6 +43,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xWXQwQlJkbkFoQnlTdWlxeVdKZG9BRDJ2REZnNWFZR1lmOGgzaGtVY1JyNWVMM1VkQndia2xOTkp1MUlSRWFUbW9oaEhJYTFnY3gtT0xab3liSTh0M0E?oc=5",
       "source": "Googleニュース（新潟日報）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "394688c52693",
+      "date": "2026年12月22日",
+      "title": "マイナポータルに不正アクセス、引っ越し・旅券・児童手当の申請が停止 復旧は未定",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVndENHFxSGctd3poWmU0OHd2aFVtSkpaY3Rxak0tb2p5Q2N0MlZSMFh6Q1NuSFZqNVl1UjNiSmhIYnFzTXpJazJfNklxMTBkNU5z?oc=5",
+      "source": "Googleニュース（ビジネス+IT）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
