@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月24日 18:40",
-  "lastUpdatedISO": "2026-12-24T18:40:31.705343+09:00",
-  "totalCount": 344,
+  "lastUpdated": "2026年12月25日 03:06",
+  "lastUpdatedISO": "2026-12-25T03:06:43.203025+09:00",
+  "totalCount": 346,
   "incidents": [
     {
       "id": "3237a2eace1b",
@@ -67,6 +67,28 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "99be25b4417d",
+      "date": "2026年12月24日",
+      "title": "岡崎市の市立小中学校のホームページの公開を停止 不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aRTBGeGJTZkJnNHdDWlR6eDNOZUY1dGtnQnp0THRkcDlmdVdkVUR6cVlkYXBYZU9vdlZJYnl0MkhPNjJYbGNSSGtRS3B5SlE3OUFNaTZSRzhHaE03SWFsUEdR?oc=5",
+      "source": "Googleニュース（中日新聞Web）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "412f18635d98",
+      "date": "2026年12月24日",
+      "title": "県立２高校で個人情報漏えい 桐生工業で555人分、勢多農林で82人分 チャットやクラウドの設定ミス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWcWQ4UEczLVJSUGpIOGJmY2lDZFdnSUJEZVBCSHJOX1JDSFpNdERmQ3liMDVtbTJqMjR2c1hkdUJMTm42MGRHREhR?oc=5",
+      "source": "Googleニュース（みんなの学校新聞）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
       "scale": ""
     },
     {
