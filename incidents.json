@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月24日 03:27",
-  "lastUpdatedISO": "2026-12-24T03:27:54.862998+09:00",
-  "totalCount": 337,
+  "lastUpdated": "2026年12月24日 10:02",
+  "lastUpdatedISO": "2026-12-24T10:02:07.965566+09:00",
+  "totalCount": 338,
   "incidents": [
     {
       "id": "2eac17cfea52",
@@ -54,6 +54,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkEzaG9CMlAzZmVjZlNzcndzalRHcU1DdEd2TEFoeTBZa3FZNkZ1dVk1anRLeDFkRzVHODFvWlZORW1QWlNPZUlEdk1qOVBqY21XbTl0ZmpzMVh6S3pKMzFBTjRfOW9BWGF4aHRVbGQzM1dfZC1VNU5rWXlNN0I3YlkzT2h1bmZzNHVQVHpDZEtObG5ybWFNM2lSTnZ5ZjJtS2JfQkRhbkdXQUJLZ2I2OWJrMTV1TFFpYnhTc3lldHdqcC1fSzh5Z1B1NlfSAXxBVV95cUxNMUwxSExZUEN2c3RZNWJHNUFoSkRBTzJjR21SSWNOZGxyYTdkbElKYkJXaXpFbUh4cExnRUNvVkRhSWIzWi0yaXdpR0tleHRheWt3bWZlZzI5TVFLR3ZGVUJXQUoydm1XSVJzQjZXTjY2dHVXZWlzSUZTZEpN?oc=5",
       "source": "Googleニュース（ｄメニューニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "bb86c75b0b18",
+      "date": "2026年12月23日",
+      "title": "学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大",
+      "description": "新潟県立看護大学は、学内システムが不正アクセスを受け、学生や教職員などの個人情報が流出した可能性があることを明らかにした。",
+      "url": "https://www.security-next.com/193765",
+      "source": "Security NEXT",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
