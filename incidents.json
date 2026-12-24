@@ -1,8 +1,74 @@
 {
-  "lastUpdated": "2026年12月24日 10:02",
-  "lastUpdatedISO": "2026-12-24T10:02:07.965566+09:00",
-  "totalCount": 338,
+  "lastUpdated": "2026年12月24日 18:40",
+  "lastUpdatedISO": "2026-12-24T18:40:31.705343+09:00",
+  "totalCount": 344,
   "incidents": [
+    {
+      "id": "3237a2eace1b",
+      "date": "2026年12月24日",
+      "title": "小学校で児童9人分の「健診結果通知」を紛失 終日不在の担任の机に職員が封筒を置く 今後は手渡しを徹底へ=静岡・焼津市",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DLWRacWxCbW1RYmxMTTZqUnhmalZpN2hMWjkwVlhWeWU5NE5DX0d4c2NwanZ4RVRRckRaNXhjd2dnaFJIWUFXbTZfellRY1NBY0VxN3hyYlowTU1mWWdjZEliZm9ySEZfWDNyeGhSVE5OQ2pBSDQzcWF5YUhPTG8?oc=5",
+      "source": "Googleニュース（Yahoo!ニュース）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "a7dec02ab6ce",
+      "date": "2026年12月24日",
+      "title": "埼玉県立大宮中央高校にサイバー攻撃、生徒・教職員3万5,757人の個人情報漏洩の恐れ 成績や教職員のパスワードも対象",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnotbktaVEZENzZza0pSMDl3SGFtM2s1aFRFNjBJWUxCYkliOG8yWlVYXzdJRE54RG1hZWdQTHZSdlpNSmViNDVjTzZqcE5LUm04ZzI0RzU4TzdVYVN2VW5pcEcyRkdQZWlNRTN6MWJYQzRwMEYyNHczdS03OE85RVNCeS0wU2pyTVNvUlRWTWtKcUI1NElsSVRvQ2VSVm9PaEhiaGRITGZFUzNYLThveGh3c055QU9KbUp3?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "91b2d9a9ab45",
+      "date": "2026年12月24日",
+      "title": "モトヤエデュケイツの自動車学校サイトにサイバー攻撃、個人情報漏洩の恐れ 運転免許証やマイナンバーも対象となる可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVy05VDdET3hjRkxuZUh5N3FKazB4V3RBVk9uenZXdFBCSFJRR0x0aTg0aDJ0REdfd1U0SEV0TFBHQ1lEeHozNDJpWHNkQjhkSjNGVDJkZXFVblJUSXJzTE42bGY1LW5sT0I0cXRKVXhGZ0tqTTl4QXZZX3RWckE5X09lc2M1eUFuZ0NlSjhyWElEYy05ZS1RTHM0UjBXSVVEWW5YZHlTVWRBQQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "1799655b308a",
+      "date": "2026年12月24日",
+      "title": "東北公益文科大学の教員のメールに不正アクセス 学生の個人情報含む4178通が流出した可能性",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN0VmS3d0MGlkVV96REhmLVJ4Y2c1TW1XUVBSbk9aMUdUUVdCWXYzbnpyc1ZKbDRwdG5uRHg2NmdMclpzUFlwQU80VmtjTnFlM3lqbF9fMmpLenAxbENJeG1UTEQwM0dVVGRPTVg5VXpJQWNTT1dXZWNWU2JvNDRQQ1ZZbmltS2M?oc=5",
+      "source": "Googleニュース（日テレNEWS NNN）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "1fc7f124ca99",
+      "date": "2026年12月24日",
+      "title": "東北公益大 学生個人情報流出か 教員メール不正アクセス 山形",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nT3EzYUlrZ0JUUWVMUWMwQWdlTDgxdEVoaUFGbk84amh5Q3RncEVWWDRMZ2thZXdpdmVMN2pTTnZ1ckJTaXJkbjVIckt0dkhranVyX0xPTTh0V0ZGa3Fj?oc=5",
+      "source": "Googleニュース（NHKニュース）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "a526dd4e0270",
+      "date": "2026年12月24日",
+      "title": "令和健康科学大学、学務システム「CampusMagic」に不正アクセス 個人情報流出の有無を調査、学外からの利用を制限",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPblVhSFNnOHVrNFI4bm1fcHJyYnF6STMxaFVHZDBUbDVGSzR1Mk84NmJPYzVXa01UOWpsejVQYmE1aEc5anJlY2NMR0JWRnpaYWE1TTRySkZ3SkthSXlWOTk2WjY1SXdZUGIyRmRUbDBXR2I1T2d5RXN4T3dTbEFmbHBpeS1pNE5XRUpweW9XYmpwZmFWcHJyNWhJc0hDZ1Y1UG9oZW5iR256Qks1cTVaSWc0eDVQV1FZMFFDaUJhRQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "2eac17cfea52",
       "date": "2026年12月23日",
