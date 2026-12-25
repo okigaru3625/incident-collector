@@ -1,8 +1,30 @@
 {
-  "lastUpdated": "2026年12月25日 03:06",
-  "lastUpdatedISO": "2026-12-25T03:06:43.203025+09:00",
-  "totalCount": 346,
+  "lastUpdated": "2026年12月25日 09:59",
+  "lastUpdatedISO": "2026-12-25T09:59:00.507738+09:00",
+  "totalCount": 348,
   "incidents": [
+    {
+      "id": "ba6a82e36aab",
+      "date": "2026年12月25日",
+      "title": "柏市立小学校で教員が私物のデジタルカメラを校内で紛失、児童100名以上が写る写真約350枚を保存",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yNkpEUFZtMWQxUGdTRlJlTjFnTTRlWTRRVGV1Szg1aHNMTTh0ZW43cENkZlBoVXJqWDVpZ005SVdMZWRuOXFKd2VvVmFaMjA?oc=5",
+      "source": "Googleニュース（柏つうしん）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "5a4c0d6ce8d9",
+      "date": "2026年12月25日",
+      "title": "本学サーバーへの不正アクセスによる個人情報漏洩に関する対応完了のお知らせ／お知らせ／在学生の方",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iSlJ0SWdaY1dnbmljYjEycVdPR2pTV2FOYmctczFzQTRlMjBLanFuaFluNWc0VWFhRGJMNnZFUzdvSVB5N2RuMHAxN2dZOGo0OWhrUUo4OVRBbnUyUXB5ZC1RNFUtUGVZWDh1VFk1dElhdw?oc=5",
+      "source": "Googleニュース（神奈川大学）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "3237a2eace1b",
       "date": "2026年12月24日",
