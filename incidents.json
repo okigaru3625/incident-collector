@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月25日 09:59",
-  "lastUpdatedISO": "2026-12-25T09:59:00.507738+09:00",
-  "totalCount": 348,
+  "lastUpdated": "2026年12月25日 18:42",
+  "lastUpdatedISO": "2026-12-25T18:42:41.323008+09:00",
+  "totalCount": 355,
   "incidents": [
     {
       "id": "ba6a82e36aab",
@@ -21,6 +21,61 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iSlJ0SWdaY1dnbmljYjEycVdPR2pTV2FOYmctczFzQTRlMjBLanFuaFluNWc0VWFhRGJMNnZFUzdvSVB5N2RuMHAxN2dZOGo0OWhrUUo4OVRBbnUyUXB5ZC1RNFUtUGVZWDh1VFk1dElhdw?oc=5",
       "source": "Googleニュース（神奈川大学）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "83e2ff8e3dac",
+      "date": "2026年12月25日",
+      "title": "横浜市立中の教諭、生徒の個人情報書類を紛失 ２１１人分の名簿や成績一覧",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jVjYyNFVxZXE0NHMydE8wRzdvMjN2dktwQ2tlOC1QWkplUjlaZFRWbGNVNmZ5ZmhXaUE1a3AwM0dNa2dYQmdQWUk4QXk5R2dITkpmOEVJZzJiZ1pOZmphTFJvYTk0UnZKNDUwcw?oc=5",
+      "source": "Googleニュース（カナロコ）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "b92426c402dc",
+      "date": "2026年12月25日",
+      "title": "【速報】マイナポータルへ不正アクセス 約30万人分の個人情報が外部漏えいの可能性 古川デジタル大臣が明らかに",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HbnRhRFp4VkNuOEZLbjNUaWJvQjVXdU1Rbm9GSVdTVTY1WHhHM0VaMzRZWTE2MUtITXphOEMyQUZEdlZNU3BzeUY5NUFCMUJwb3FKSk83aw?oc=5",
+      "source": "Googleニュース（TBS NEWS DIG）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "539efc45f5e7",
+      "date": "2026年12月25日",
+      "title": "ベネッセに不正アクセス、個人・学校向けの全デジタルサービスを停止 進研ゼミなどでも案内、個人情報への影響は調査中",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1dqSXRKNGZyRVlDTmI5Y3FfaU1vb1FKNWhUOTJCSmI0bEoyY0NPRmphRUJ6YzZKajRPOVZtZVV1Y2NKMF9sWkF0c0Q5M1JfR0tYNkx2bDNkQUVGVDhQbUFGeFBEUzlkaEVHcnRXR2FHWTRiSGFvZnJYTmI3WGRyb2Z4Um9JZklGM0tTN1lMREJseS1mbzZwNjh1TzA0c2J2Z1pLd2V1NE0?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "ad020cd5bb7e",
+      "date": "2026年12月25日",
+      "title": "ベネッセ、不正アクセスの検知で個人向け・学校向けの全デジタルサービスを停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UREFYc01FODR6RDBjSFdGeENqdFFGcWFJT3p4bW83Sk1CRnotd1N1aS0xbEdISDlMZUVzeVdRMHlXOVU5OEdSV2YzWDBtSkdMbkZhUGdGeEVsblpzN0lreHVzLUFqTUk?oc=5",
+      "source": "Googleニュース（テクノエッジ TechnoEdge）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "5225b0969996",
+      "date": "2026年12月25日",
+      "title": "ベネッセ会員サイトに不正アクセス 個人・学校向け全デジタルサービス停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EWF9mbzZRZFgxMWZmLU1RUnBVTzVEa1JfX1N4cW9UUGhtcDdDalZFQlRhMmRkMDV1bDRGb3gyeGJZeEtGbjN5bw?oc=5",
+      "source": "Googleニュース（株式会社アクト）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
@@ -180,6 +235,17 @@
       "scale": ""
     },
     {
+      "id": "13192fc320aa",
+      "date": "2026年12月23日",
+      "title": "群馬県の県立高校2校で設定ミス 修学旅行のグループチャットに生徒145名と保護者等410名の情報、心の状態のアンケートも閲覧可能に",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ZVZpWVc3RUN2UjZRT1VtVUpJcjZWTmNxRlhYcldEWG1zUHNKc2NwemV2enE0Yk8wQWpWNm5UM29MbkhWS2VYenZKV005NnBucVQwVmVzelFUS3o4d2pMY3FyUVB6RUZRV1U0VkpEZHR5cjFQSHNzMlJqNDA?oc=5",
+      "source": "Googleニュース（london3.jp）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
       "id": "c0ae73dc9ef1",
       "date": "2026年12月22日",
       "title": "外国人ら２３４人の個人情報漏えいか 高知県委託の日本語学習支援ツールに不正アクセス",
@@ -265,6 +331,17 @@
       "source": "Googleニュース（中国新聞デジタル）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "a5687ef1ea02",
+      "date": "2026年12月21日",
+      "title": "放課後児童クラブ連絡アプリ(hugnote)における不正アクセスに伴う個人情報漏えいの可能性について",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEJFOGtnamFIdklQMFlZZUN6aTdPdjdMSFhlQnAxU0JmeThuVVJNYldNMUFfUlhyOW9UdUk0LVU2MEpLV0dvN2pZbzNxQnlrRlkxVXA5WnoyLTNrQlh6MGtJM3M5bXJvRWFhdTNzQVdGZG5OQUI3UVM0VzFCWVFNaEt1ZE03LUlnWjQ3NzFqM29lNHU4QkE1Qkc2V0ZycVdUVUZYbHdVc1dJNGRRdVJZejQ4ZlAwdHJCWWNkOFZ2cFl3MHBYZnBz?oc=5",
+      "source": "Googleニュース（加古川市）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
