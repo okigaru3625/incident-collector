@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月25日 18:42",
-  "lastUpdatedISO": "2026-12-25T18:42:41.323008+09:00",
-  "totalCount": 355,
+  "lastUpdated": "2026年12月26日 03:08",
+  "lastUpdatedISO": "2026-12-26T03:08:02.080407+09:00",
+  "totalCount": 357,
   "incidents": [
+    {
+      "id": "50a335b95a4f",
+      "date": "2026年12月26日",
+      "title": "「マイナポータル」30万人分の個人情報漏えいか 9000人分のマイナンバーも「多大なご迷惑を…」デジタル大臣が謝罪",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90VUotdTZXYUhkQ1A1RXo0VEdwN0lmNVpYR3ljR3I0T0trYzdFTEktVEhqeWZwY1RyU0dDWlpqNmJnTTgzb1Jhd3UzQmFYSHd0MVRXOGFzTmMtcXk1ZFNkMW4zRmU?oc=5",
+      "source": "Googleニュース（TBS NEWS DIG）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
     {
       "id": "ba6a82e36aab",
       "date": "2026年12月25日",
@@ -78,6 +89,17 @@
       "source": "Googleニュース（株式会社アクト）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "a1adefd79645",
+      "date": "2026年12月25日",
+      "title": "生徒の個人情報含む私物USBメモリを紛失 - 周南市",
+      "description": "山口県周南市は、市内中学校において、生徒の個人情報などが保存されたUSBメモリが所在不明となっていることを明らかにした。",
+      "url": "https://www.security-next.com/194287",
+      "source": "Security NEXT",
+      "category": "紛失・盗難",
+      "color": "amber",
       "scale": ""
     },
     {
