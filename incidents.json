@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月26日 09:46",
-  "lastUpdatedISO": "2026-12-26T09:46:19.000896+09:00",
-  "totalCount": 359,
+  "lastUpdated": "2026年12月26日 18:16",
+  "lastUpdatedISO": "2026-12-26T18:16:17.673168+09:00",
+  "totalCount": 360,
   "incidents": [
     {
       "id": "50a335b95a4f",
@@ -210,6 +210,17 @@
       "source": "Googleニュース（みんなの学校新聞）",
       "category": "誤操作・誤公開",
       "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "2183b3126121",
+      "date": "2026年12月24日",
+      "title": "旭川市立大学に不正アクセス、教職員等の個人情報が流出した可能性高い 機器をネットワークから遮断｜セキュリティニュース",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUEtTN1VKbl9VYVg1NVl0V0otemFvQ0t6SDZKeW54TEZRZTlNWDRnOTdGeFd4ZEdoUXhqT2JEUFkzTEcxTVgtSVRQOXp2X1RBbjdkZGVsS3ZVdThKUU52VDBZdUlWQ0hHamxQdm5TSkEwQkFIV0dCN05HLW1oY0o1dk5VaFhLOGI1cjk4UWFSczJwcnZ2SUxkTFpvUHUxV3VWUm02bVdaTC11SmxDcGRHVkFyMUdIT014SWZUekFR?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
