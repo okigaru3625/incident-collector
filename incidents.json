@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月26日 03:08",
-  "lastUpdatedISO": "2026-12-26T03:08:02.080407+09:00",
-  "totalCount": 357,
+  "lastUpdated": "2026年12月26日 09:46",
+  "lastUpdatedISO": "2026-12-26T09:46:19.000896+09:00",
+  "totalCount": 359,
   "incidents": [
     {
       "id": "50a335b95a4f",
@@ -12,6 +12,28 @@
       "source": "Googleニュース（TBS NEWS DIG）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "b4709eb180e9",
+      "date": "2026年12月26日",
+      "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集開始　締切1/7",
+      "description": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集が始まった。受付締切は１月７日23時59分だ。改訂版では教育版ゼロトラストアーキテクチャ」の考え方に基づいたセキュリティ対策を速やかに推進する […]",
+      "url": "https://www.kknews.co.jp/news/1225pabkome",
+      "source": "教育家庭新聞",
+      "category": "調査・報告",
+      "color": "blue",
+      "scale": ""
+    },
+    {
+      "id": "e722ba6a4684",
+      "date": "2026年12月26日",
+      "title": "佛教大学にサイバー攻撃、学生・教職員・保護者の延べ2万8,602件の個人情報漏洩の恐れ",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2ZCR28tU01PS0xrbEY1SGlMVkR2SGMwV2VVLWFKZXBVYWlRbDB4d2ZVMUZ6Q1VvemFXcDhlMF9YLXVwVmJJOWZpQUhvRmVIQVJvdmhwU1ZKVlR6SHhfblUwb0dKeWZzQnZ2dmROUTNRQk5ZRTUzcEdfMXZEV3RoWEVvdU1CU1UxMTlsLUZEbXN2Q3RkZU1DWGp3amFPVTZYUnRiU2xBUUFKdw?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
