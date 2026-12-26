@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月26日 18:16",
-  "lastUpdatedISO": "2026-12-26T18:16:17.673168+09:00",
-  "totalCount": 360,
+  "lastUpdated": "2026年12月27日 02:10",
+  "lastUpdatedISO": "2026-12-27T02:10:30.004053+09:00",
+  "totalCount": 362,
   "incidents": [
     {
       "id": "50a335b95a4f",
@@ -32,6 +32,28 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2ZCR28tU01PS0xrbEY1SGlMVkR2SGMwV2VVLWFKZXBVYWlRbDB4d2ZVMUZ6Q1VvemFXcDhlMF9YLXVwVmJJOWZpQUhvRmVIQVJvdmhwU1ZKVlR6SHhfblUwb0dKeWZzQnZ2dmROUTNRQk5ZRTUzcEdfMXZEV3RoWEVvdU1CU1UxMTlsLUZEbXN2Q3RkZU1DWGp3amFPVTZYUnRiU2xBUUFKdw?oc=5",
       "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "9a45497dccf0",
+      "date": "2026年12月26日",
+      "title": "ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zYUFKVzk4RWl2MDhmXzhSb3ZxUUVEb0NLMG1iUTl0Y2NTYWlYcmxuLTJNb3BEQkQ0TDdiajNNY25LWHZzNmlrWjk5Q0xDRjVBbWc?oc=5",
+      "source": "Googleニュース（CNET Japan）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "a0fdaedfd607",
+      "date": "2026年12月26日",
+      "title": "ベネッセ、一部会員サイトで不正アクセス検知 個人向けと学校向け 全サービス停止を発表",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwV3duZEJ4cHhGRko3Ums4SjVIREJmT0xGRDhPQnNNSnV3TFNlNktnOEEtVWQwNjFlXzVKd04tM01DNWZrcXJnVlBGcnotWjZjNkxxOHY2NEd1LU5JdFlfWWtkOFZHWVg3OXdLT09Icm44a0lZVFE?oc=5",
+      "source": "Googleニュース（産経ニュース）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
