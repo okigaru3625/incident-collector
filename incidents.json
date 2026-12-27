@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月27日 21:24",
-  "lastUpdatedISO": "2026-12-27T21:24:43.468030+09:00",
-  "totalCount": 368,
+  "lastUpdated": "2026年12月28日 04:20",
+  "lastUpdatedISO": "2026-12-28T04:20:10.432486+09:00",
+  "totalCount": 373,
   "incidents": [
     {
       "id": "21de483fc7dc",
@@ -43,6 +43,50 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tMWszSlhEcjRibTROWGlsRl8zNm1sdXRUZmdpVkxsWnpnWDNORlppMHlYdWtmR3A0T2tyLVQ5Z205NlFOdG9QVTNGb1h6ZTFJLVlZ?oc=5",
       "source": "Googleニュース（東京報道新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "dcbb2fb61220",
+      "date": "2026年12月27日",
+      "title": "NHK学園に不正アクセス 生徒・教員計5114人の個人情報流出か",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaFREWGQxYmtxSS05Rmh1bzA3NnZPdlBRbG1vVndSRnZtTTJtdk05TjJYd2FNdFpDM1dObVM0VmpLcW9nRTgwUjZMSUViU0xmODJ0dzhBNXJpbmpTdnc2b2JsMmdIWGc?oc=5",
+      "source": "Googleニュース（朝日新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "dbb374048be4",
+      "date": "2026年12月27日",
+      "title": "NHKの通信制高校、生徒4244人分の個人情報が漏洩か 不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1neHBaNnlLR3dORXRFUWlGdTlySktHU1FrTkRYNG1WOE5KdUxxdkNJMmtBd0thT2lOdV9uZUNkdjRlVlFQV2VKMUQwalBGRUVIQ2RDQ2c3bWRCVUhBTENPeW9lX2wzaHdLdkdwdg?oc=5",
+      "source": "Googleニュース（日本経済新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "b843e721fe46",
+      "date": "2026年12月27日",
+      "title": "ＮＨＫ学園高校、生徒の氏名計５１１４人分と生徒提出のレポート３０万件の個人情報流出か",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RZDNFeUVQVXROSlFjSmdjWWZzZXhaS2pmekFiTmNMWmlPOG53UWlieHVubzB2UTAwbHJVMTZvZ1ZET3dGblVCdTZUdHdnLXdNbmQ2eEFWb0dLcVFjdUhDX0ZiU1ZTZw?oc=5",
+      "source": "Googleニュース（読売新聞）",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "889580f716f7",
+      "date": "2026年12月27日",
+      "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか | NHKニュース | サイバー攻撃、教育",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZXzVEMFBWeHpVMTdNVkljRzI4N2VqUDJMcWtwRWplRk5TQmZaQktGMHVtSk4wZ0NWaFhVenJxREVTcENqQnBxNExEMWVwcE95UWJVcUtWbmJCMi1ES3NJ?oc=5",
+      "source": "Googleニュース（NHKニュース）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
@@ -386,6 +430,17 @@
       "source": "Googleニュース（london3.jp）",
       "category": "誤操作・誤公開",
       "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "9de36f8c1501",
+      "date": "2026年12月23日",
+      "title": "ジャックス、個人情報3万2000件漏洩 学生証の画像データ176件も",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nekY4dW8zWVZkMklka1JVRF9CbzM0cjc4YlZDMk1uMWlQWFh2WDRZLU81N1VBSFBEN0UxRURKSmhITjFFYmZZRnFmUC1uZVRCei1jNmNSUTdYX0h6VkJZQkJYNTd0cXctRTZxWQ?oc=5",
+      "source": "Googleニュース（日本経済新聞）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
