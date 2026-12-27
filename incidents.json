@@ -1,8 +1,52 @@
 {
-  "lastUpdated": "2026年12月27日 12:37",
-  "lastUpdatedISO": "2026-12-27T12:37:30.531593+09:00",
-  "totalCount": 364,
+  "lastUpdated": "2026年12月27日 21:24",
+  "lastUpdatedISO": "2026-12-27T21:24:43.468030+09:00",
+  "totalCount": 368,
   "incidents": [
+    {
+      "id": "21de483fc7dc",
+      "date": "2026年12月27日",
+      "title": "浜学園にサイバー攻撃、最大約27万人分の個人情報漏洩 成績や支払い履歴も流出｜情報漏洩のニュース",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1dLYUI0Y0pXNTJpYS1venFWbFdxcFB2RS1fNlZjcU5oQVBsRnFJemMwWE9mMnVKOEFxcm9rbVVFVmU1T05TWU5rYy1mQVlSMHJXNVQ1dzBDNUtubXNNSUZNUE1nQ1lEWmhWb00zbkJacFd6UEx0STAyTzBJRmFieTQwcGNOX0hmNjJjdndBUzVHaDBQbHQ2X0FpbW5vR1hFcGFDa3VlRjg0QQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "b7a812f2af07",
+      "date": "2026年12月27日",
+      "title": "延世大で再び個人情報流出、不正アクセスで",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVmlPeC1GZVV0ckd1NGpFZEp5S0pZYlptMzlBVzV2Zl9DbGtoMEt0RGZtdEJBbFg4UmZTbGJpMEpOZ0d1Zng5ZW9ZQUlaaElPNXdUa3dTaTVZdHVHbjV1elNiWERNcl9SU1hNa3V4WVNnTWZlYjA0SVJlQVFzTjFHbNIBlAFBVV95cUxOSzNZbndHNWJBQ2liT0N1NHVONy05Wk9DenVHaFhnLW5DT2ctbGlqcldtbWxEVm5xMGhDQ3RqWTJPdlJOajVtWm1aTU5Qb2FUN1RMVzRRYlpJNWk1bXhubW9HaHlLZG8wSWR1ajBRVUk2TERwOWpBa3RnQXZFcFlRTkVBTExCYzhhcXRXWDZzSi1KakNV?oc=5",
+      "source": "Googleニュース（Chosunbiz）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "865eb6f2c0c6",
+      "date": "2026年12月27日",
+      "title": "ベネッセ、不正アクセス検知で個人・学校向けの全デジタルサービスを停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wb1VZZEtacTdodWRRWFJhTXBLRTREZzVCSnp1ZktrcVVDY0dUZGpJNTJfZXc5Y1o2R190SFVXUXlTSTdfd3kzbzZqZ2lidy1HTHY0OHZlRzlBOEQzTFJ4Z3FHeGN6enJMbUE?oc=5",
+      "source": "Googleニュース（AppBank）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "1beb87852f5e",
+      "date": "2026年12月27日",
+      "title": "進研ゼミやClassiが利用停止 ベネッセが不正アクセス検知、冬休みの学習に影響",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tMWszSlhEcjRibTROWGlsRl8zNm1sdXRUZmdpVkxsWnpnWDNORlppMHlYdWtmR3A0T2tyLVQ5Z205NlFOdG9QVTNGb1h6ZTFJLVlZ?oc=5",
+      "source": "Googleニュース（東京報道新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "50a335b95a4f",
       "date": "2026年12月26日",
