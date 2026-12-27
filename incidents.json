@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月27日 02:10",
-  "lastUpdatedISO": "2026-12-27T02:10:30.004053+09:00",
-  "totalCount": 362,
+  "lastUpdated": "2026年12月27日 12:37",
+  "lastUpdatedISO": "2026-12-27T12:37:30.531593+09:00",
+  "totalCount": 364,
   "incidents": [
     {
       "id": "50a335b95a4f",
@@ -144,6 +144,28 @@
       "source": "Security NEXT",
       "category": "紛失・盗難",
       "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "789ef4a19ac8",
+      "date": "2026年12月25日",
+      "title": "富山県、中学校4校の担当者名などが漏えいした可能性 パンフレットを送った佐川急便に不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNTzB2alFtM245WFJvSjBrdF9OSWszTGFUQTVtd0F5bFRqSWNoSjNXYjN0b29aeUpJbkctUE41OGxlbThRdWRJWEVrSjJNZ3JPQ09iM0cwWE5uNmJMZlk1TDhVbTgyYk9TTnN2SGlsSXJ6Zw?oc=5",
+      "source": "Googleニュース（london3.jp）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "db45e601dd0e",
+      "date": "2026年12月25日",
+      "title": "新潟大学の英語学習システムに不正アクセス、25,027アカウント分の個人情報漏洩の恐れ 「NemesIIS」を悪用",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTdPLW5tbXVyejdGVUFwSDZxTWtFZVZhYTlCM2Q1bndCd2lfQ0w3UzBMby1iemJFSjBoc1Rvb1QySEhHZjZmRjducnhRMHNSU0V0QWpRSGExMGJSRURjdEgySWVKd3ZaNklXZ0NZNWtTYk9BLTljQ0UxUlVoWjk3QndYeGgyeG52dTlycVZ3WWtFcnI2U2dFcjF3QUF1bWU0LVpTTmtmX2djbEZXZmJv?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
