@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月28日 19:40",
-  "lastUpdatedISO": "2026-12-28T19:40:05.435084+09:00",
-  "totalCount": 381,
+  "lastUpdated": "2026年12月29日 06:50",
+  "lastUpdatedISO": "2026-12-29T06:50:50.483206+09:00",
+  "totalCount": 383,
   "incidents": [
     {
       "id": "5d38a489b583",
@@ -87,6 +87,28 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcmlYbXRBY2x5dEVBZk5oMzFtckcycFg1YlhnN2ZPcHI1MmtxU3lacENEbWRmUWFFUHhnck4zZThFejJoaTBvSXFBaWFQbWhGeC1Obmg0V0lDNFBrZDJRdWQ2b2N6NWx5NWUxM0lZbGpFQWR4RWF5dWVlTVVCY3h1S2x4WG1Sd2gza1pfUWpzVmhjTllLWEd5d1NFRlJkUl9FN0wtUlNGVXFSQzJtN19FS2JvNU9XTXc4?oc=5",
       "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "12704d8496f0",
+      "date": "2026年12月28日",
+      "title": "ベネッセに不正アクセス ミライシード停止で宿題・学習確認に影響",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSYWFGRGc0b0lfMDlaSjhyS0N4dy1IbjdlVmE4WnYzcDFfd19RLUNQQUxpbFlmWktFLWxwdkgzc3BTQTFxVndYUHhVazBEdWJsdVVxaTZ3?oc=5",
+      "source": "Googleニュース（教育新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "770110c1cad5",
+      "date": "2026年12月28日",
+      "title": "ベネッセ「進研ゼミ中学講座」に不正アクセス デジタルサービス停止 [情報漏洩・個人情報流出の最新ニュース]",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WRVcwbFdEY2NJVXlEN3FjMnZfOEtMVUxRMGdzb2s4TndDZHdsVk1YM2FRMkxBRHR6LS1qMHdfcllaWDl3LWFfQllvVFBzSmpkbU5aR2trLVBaZ0JJZjhZWG9XZEs0bm8?oc=5",
+      "source": "Googleニュース（朝日新聞）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
