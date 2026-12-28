@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月28日 09:27",
-  "lastUpdatedISO": "2026-12-28T09:27:03.282791+09:00",
-  "totalCount": 374,
+  "lastUpdated": "2026年12月28日 19:40",
+  "lastUpdatedISO": "2026-12-28T19:40:05.435084+09:00",
+  "totalCount": 381,
   "incidents": [
     {
       "id": "5d38a489b583",
@@ -10,6 +10,83 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nMG9McmN3LTcwTjM1QnZLZEw2VWg2OUdqbHlaeE9vWU5OcldsUmNYSDE1YWpLaWFhOGNuMFd1YUlJTHA5OUVSNmpoN296QjRrLS1faDExNzRHNTlTYzhGbVNCU0Zha3pvN0QxYVNzYlFxTm5ZOGww0gF8QVVfeXFMTVVScXRyRUdPS1BpTXhVMU1LMmd5dWl6eWx5VktsQkZYaFFqXzREd1hlaHEzZ2RNUmtzMFVURnM0SVFlUTJ6TkZ5Wi1HVHU4M0prVDZoRXNEeTJsSFF2c0NSRkl3V2p3R0tWOWR6dnktQmpqeXM3ZmlXLU1vXw?oc=5",
       "source": "Googleニュース（Infoseek）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "40639e0bbba2",
+      "date": "2026年12月28日",
+      "title": "患部写真と氏名、千件紛失 京都府立医大北部センター | | 全国のニュース",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VSXlaajJaZHk0cXlPNEVwM3ZZVERkSG9ObWRkSE4wWllwaFBmTVhndnNxbVFoZ2U0cEdER3pfY0pKSXBiRUNXODVzelZUd0NOWlBiVkdB?oc=5",
+      "source": "Googleニュース（佐賀新聞）",
+      "category": "紛失・盗難",
+      "color": "amber",
+      "scale": ""
+    },
+    {
+      "id": "9de840ecbac6",
+      "date": "2026年12月28日",
+      "title": "小樽市の高校で奨学金支給決定の情報を誤って当事者以外の保護者にも送信　学校側が謝罪",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcXkwZjJsRlV4UXp6eGRkUzZlWjZ0WlYwT0ZoaWlZemtEVjM4bVpKMjVodkxuMTJFZnhCLWhYY1NzeGFRWWEza05sUVVPSE1UWDdrRVdHTUlaMlFYRUMwS0k1d3B3YlZPSXlIX9IBckFVX3lxTE9GRWZFeHZDZWdhTmlTbVNHQ3lHQ2ZpcENnUi1FSnUwcEdocmZTb19nSHhTamg4OUN5Q01qVVZtcjRnMnBkMDZEeEYySjVRTXhHZXdtRW1hZW1kNUVKXzhsSUlWSjA1ZmpFVHJ5TGNIeGNodw?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "41ea7a49c568",
+      "date": "2026年12月28日",
+      "title": "ベネッセ、不正アクセス検知で全デジタルサービス停止 学校向けサービスは年明けの再開目指す",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KNWQ2ZG1ZdGpWRmstaUxaWFlIVzc5NXdLSGRkN3VkVFZhUWJlQzg1Z2FYR1YzMGl4V3ZqSFBwakVfTFY1NjdteWlCcGJTbkdlcjJDYkY0bjY3R2R6MklhazNDbXE5Rzl1R1E?oc=5",
+      "source": "Googleニュース（NOVAIST）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "2fcbf1de38e5",
+      "date": "2026年12月28日",
+      "title": "小樽桜陽高校が保護者102人への連絡で個人情報漏えい　クラウドサービスで「他の保護者の氏名」閲覧可能な状態に　北海道",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxS3c5dDc0bldybWJ1M1REWUk5Sl9UTEU1Y29sODZVcEVhZ1A5RWtZUzA0ZUFwNFJkRkozNjdxMnNLOU9RTGxfQVYyRnFtNWJaUDY1a2FxYVl4bDlrY2tGUmZNUkJiMDluYjJNNkhuTjVQRUFiVUp2clB5d9IBgAFBVV95cUxNOHpNLU1aLWZXX2FuNS0zZGI4QTkxcXk1ak4xWjRDdGhqd0FreHZ6NU04alo3QVFTeFVsekt6QS1zQ2h4cTNxckZNX2FhS0tjYUFOUjNGZndrTGtQVWxmUkNZMjFrRkoxUlR0b2VheThmRmt2dzRoRGx0dzR2dkRVVg?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "誤操作・誤公開",
+      "color": "yellow",
+      "scale": ""
+    },
+    {
+      "id": "4693e9c38cd6",
+      "date": "2026年12月28日",
+      "title": "ベネッセが不正アクセス検知 個人・学校向け全デジタルサービス停止",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZHFzOWdlNF8yaGFBQ3BTQVFPMHpkaUxHR0lsRDhSckNGb0xTTTNtbXZsZTAxeGxUTEJ2SmVndGpjeTJPQU4yR18wNVZraFg0SkZGdVdQMmhDc2FsUlJz?oc=5",
+      "source": "Googleニュース（Plus Web3）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "680fa60769f3",
+      "date": "2026年12月28日",
+      "title": "大和大学、入学手続システムへのサイバー攻撃で出願者の個人情報漏洩の恐れ 西大和学園の関連校も被害公表",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2NSV2xJcXdQY1VPNmlsanR3djkwM3NKeGtTRHhCU1VQVFJqQjM2dExPR1FtY0F6SUs5cHpneUdVWmxzbjEtWkplVjBkcG9tdEF5ZUVwTURYcnc3V1ViZ25ZcklPUnhHRjVkeW50dlVYSDNNZVNKWXhNdzRTeU1URUc4dXN4X3JrNmNXOEt3SEhXNXhnWDltOE9YUFJiRlZBOFgtZ0tKckt4N01DTW8yQ0ZCYmFJaHc?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "86f28a549141",
+      "date": "2026年12月28日",
+      "title": "東京大学の研究データ基盤「mdx I」にサイバー攻撃、15プロジェクトの研究データや認証情報53件に漏洩の恐れ",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcmlYbXRBY2x5dEVBZk5oMzFtckcycFg1YlhnN2ZPcHI1MmtxU3lacENEbWRmUWFFUHhnck4zZThFejJoaTBvSXFBaWFQbWhGeC1Obmg0V0lDNFBrZDJRdWQ2b2N6NWx5NWUxM0lZbGpFQWR4RWF5dWVlTVVCY3h1S2x4WG1Sd2gza1pfUWpzVmhjTllLWEd5d1NFRlJkUl9FN0wtUlNGVXFSQzJtN19FS2JvNU9XTXc4?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
