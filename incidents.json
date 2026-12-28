@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月28日 04:20",
-  "lastUpdatedISO": "2026-12-28T04:20:10.432486+09:00",
-  "totalCount": 373,
+  "lastUpdated": "2026年12月28日 09:27",
+  "lastUpdatedISO": "2026-12-28T09:27:03.282791+09:00",
+  "totalCount": 374,
   "incidents": [
+    {
+      "id": "5d38a489b583",
+      "date": "2026年12月28日",
+      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nMG9McmN3LTcwTjM1QnZLZEw2VWg2OUdqbHlaeE9vWU5OcldsUmNYSDE1YWpLaWFhOGNuMFd1YUlJTHA5OUVSNmpoN296QjRrLS1faDExNzRHNTlTYzhGbVNCU0Zha3pvN0QxYVNzYlFxTm5ZOGww0gF8QVVfeXFMTVVScXRyRUdPS1BpTXhVMU1LMmd5dWl6eWx5VktsQkZYaFFqXzREd1hlaHEzZ2RNUmtzMFVURnM0SVFlUTJ6TkZ5Wi1HVHU4M0prVDZoRXNEeTJsSFF2c0NSRkl3V2p3R0tWOWR6dnktQmpqeXM3ZmlXLU1vXw?oc=5",
+      "source": "Googleニュース（Infoseek）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "21de483fc7dc",
       "date": "2026年12月27日",
