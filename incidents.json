@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月29日 06:50",
-  "lastUpdatedISO": "2026-12-29T06:50:50.483206+09:00",
-  "totalCount": 383,
+  "lastUpdated": "2026年12月29日 23:17",
+  "lastUpdatedISO": "2026-12-29T23:17:18.939034+09:00",
+  "totalCount": 384,
   "incidents": [
+    {
+      "id": "f943b0d6824b",
+      "date": "2026年12月29日",
+      "title": "小学館 約228万人分情報漏えいか",
+      "description": "",
+      "url": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
+      "source": "Yahoo!ニュース IT",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
     {
       "id": "5d38a489b583",
       "date": "2026年12月28日",
