@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月29日 23:17",
-  "lastUpdatedISO": "2026-12-29T23:17:18.939034+09:00",
-  "totalCount": 384,
+  "lastUpdated": "2026年12月30日 06:40",
+  "lastUpdatedISO": "2026-12-30T06:40:23.090824+09:00",
+  "totalCount": 386,
   "incidents": [
     {
       "id": "f943b0d6824b",
@@ -10,6 +10,28 @@
       "description": "",
       "url": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
       "source": "Yahoo!ニュース IT",
+      "category": "情報セキュリティ",
+      "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "968b94816703",
+      "date": "2026年12月29日",
+      "title": "小学館に不正アクセス ２２８万人分の個人情報漏えいか",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qRkxnYkVMMTUwMzVxOFduUkdNeTBHUkJhQWd0SlhYVVE5UWN5b0pSRUVZNVkwQzRpRHFoNjcxOWhqWTFPdmRzRGtSLXU2cTZneVZvdmlWdzd5TVFaUFNfSFVfRQ?oc=5",
+      "source": "Googleニュース（河北新報オンライン）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "18417eadf3a8",
+      "date": "2026年12月29日",
+      "title": "小学館、管理者の認証情報悪用で侵入 推計約228万人に漏えいのおそれ、人数は調査中",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzZjY2cnBIQXdjZmJ5THlfYUhscVNQdGN2MVVjdkFCTDJfQzJBT3Uxc09KUW9FSzdTODU5NXpNRFlDcHJFYzhmMnBGdHZEQXZ4U3Zr?oc=5",
+      "source": "Googleニュース（ビジネス+IT）",
       "category": "情報セキュリティ",
       "color": "gray",
       "scale": ""
