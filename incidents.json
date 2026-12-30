@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026年12月30日 06:40",
-  "lastUpdatedISO": "2026-12-30T06:40:23.090824+09:00",
-  "totalCount": 386,
+  "lastUpdated": "2026年12月30日 22:27",
+  "lastUpdatedISO": "2026-12-30T22:27:34.964384+09:00",
+  "totalCount": 387,
   "incidents": [
     {
       "id": "f943b0d6824b",
@@ -34,6 +34,17 @@
       "source": "Googleニュース（ビジネス+IT）",
       "category": "情報セキュリティ",
       "color": "gray",
+      "scale": ""
+    },
+    {
+      "id": "5b3e66044a54",
+      "date": "2026年12月29日",
+      "title": "保護者の情報４７３人分　不正アクセスで流出　綾川町、放課後児童ク｜四国新聞WEB朝刊",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RWTE2aERkYnVMTnpMV014T0pfYi1FSWthSGpob2ZhNHllV3IzaHItQWpQNmZpYjBoRFo4RHVMN1hjMVVpeUtzQlAwYWZkSkdleld1WS1EUVBzcFBnRXFOZUtQMVN3a1BrbUh0TTYyekE1NUhFZGhR0gF8QVVfeXFMTlY4YXR1SkdZV3hfVWF0MEFEcV9fTGk2YzU5YTl4d1UwZjJIRDZmNW5jcVEtZkVVTU5TNVZJalU2YlpPTWZIU3NlLUhZT1AwSEtPbTAwUElnb2NOOGUtOHZRclNPdGxjLXNka2xCYUU5eFNjVlZISEUtWUM4OQ?oc=5",
+      "source": "Googleニュース（四国新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
       "scale": ""
     },
     {
