@@ -1,9 +1,15 @@
 {
-  "generated": "2026年12月2日 01:59",
+  "generated": "2027年1月1日 16:50",
   "months": [
     {
+      "month": "2027-01",
+      "collected": 1,
+      "isen": null,
+      "ratePercent": null
+    },
+    {
       "month": "2026-12",
-      "collected": 3,
+      "collected": 158,
       "isen": null,
       "ratePercent": null
     },
