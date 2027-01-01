@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026年12月30日 22:27",
-  "lastUpdatedISO": "2026-12-30T22:27:34.964384+09:00",
-  "totalCount": 387,
+  "lastUpdated": "2027年1月1日 10:45",
+  "lastUpdatedISO": "2027-01-01T10:45:13.736260+09:00",
+  "totalCount": 388,
   "incidents": [
+    {
+      "id": "aec1fd3baaeb",
+      "date": "2027年1月1日",
+      "title": "コープさっぽろに不正アクセス、学校給食などの利用者5,967人の個人情報が流出した恐れ 学校名やクラスも対象",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV3A3YWJ5Mm9id1JNM1VPWGhlU25aQmJWZTJkV1NVMWh2OU1OY19JUVBEcC1nbFQ1X3JrVExIUlB4SG5Tc2haWTVIVnFGVVVNMzJHYm9FZDFTTHZ3ay13d0dKYWtlaTg5TVF4bEpST2I3bHAzakZfVFZBenZLbDl3SHJJOFdSX3pDcmNDWVlCTUlxQQ?oc=5",
+      "source": "Googleニュース（合同会社ロケットボーイズ）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
     {
       "id": "f943b0d6824b",
       "date": "2026年12月29日",
