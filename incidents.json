@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2027年1月1日 10:45",
-  "lastUpdatedISO": "2027-01-01T10:45:13.736260+09:00",
-  "totalCount": 388,
+  "lastUpdated": "2027年1月1日 19:30",
+  "lastUpdatedISO": "2027-01-01T19:30:04.263718+09:00",
+  "totalCount": 390,
   "incidents": [
     {
       "id": "aec1fd3baaeb",
@@ -12,6 +12,17 @@
       "source": "Googleニュース（合同会社ロケットボーイズ）",
       "category": "不正アクセス",
       "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "a727953027d3",
+      "date": "2027年1月1日",
+      "title": "ソウル大のGメール利用者　個人情報流出＝他校でも被害相次ぐ",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ubzZZTzNFaE1EaEhpQVN1ZHZQRDE3ZElhdGxvUkZRRDk2NkFhOFRycDRUdl93Z191Z2FIc09kYlRoRVoxejlBdUxTb1FrbFJ3cWI2YXpFeklxNDVLWUp4YnU3bVEycWsySm8zb1ljdW5yajBUS0UzellyaTc0U1nSAYQBQVVfeXFMTTJxOV9GellmMURBYVo0MGh1WnF6eDg2WmpKTGRoX2ZYZ1V5aXloT1RLUk1vaFo2SGEtZlpNU05pN1BPanlLUGJBbk1wMnJ4VHloRXFVT0ptd0s4aFBfcUpQWV9MUzJnX0pFeE8ycktfMC1FdW1PaUFNYWdXS0tsM0ZVVHNI?oc=5",
+      "source": "Googleニュース（ｄメニューニュース）",
+      "category": "情報セキュリティ",
+      "color": "gray",
       "scale": ""
     },
     {
@@ -54,6 +65,17 @@
       "description": "",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RWTE2aERkYnVMTnpMV014T0pfYi1FSWthSGpob2ZhNHllV3IzaHItQWpQNmZpYjBoRFo4RHVMN1hjMVVpeUtzQlAwYWZkSkdleld1WS1EUVBzcFBnRXFOZUtQMVN3a1BrbUh0TTYyekE1NUhFZGhR0gF8QVVfeXFMTlY4YXR1SkdZV3hfVWF0MEFEcV9fTGk2YzU5YTl4d1UwZjJIRDZmNW5jcVEtZkVVTU5TNVZJalU2YlpPTWZIU3NlLUhZT1AwSEtPbTAwUElnb2NOOGUtOHZRclNPdGxjLXNka2xCYUU5eFNjVlZISEUtWUM4OQ?oc=5",
       "source": "Googleニュース（四国新聞）",
+      "category": "不正アクセス",
+      "color": "orange",
+      "scale": ""
+    },
+    {
+      "id": "39954f47dbf1",
+      "date": "2026年12月29日",
+      "title": "小学館に不正アクセス",
+      "description": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2Nkk5MGZBcXp5U3pRS2hYVjFqYk1NSF9sWmtQal93cU9GVDQ1a0VMUU1SNERKcVFCNU1FbjJwMDVncVQzYWNDSDltSU45SEp0M0k5YnJ5a3NtU2c?oc=5",
+      "source": "Googleニュース（下野新聞社）",
       "category": "不正アクセス",
       "color": "orange",
       "scale": ""
